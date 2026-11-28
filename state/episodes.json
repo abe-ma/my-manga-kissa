@@ -1,9 +1,16 @@
 {
- "updatedAt": "2026-11-28T05:05:48.653Z",
+ "updatedAt": "2026-11-28T18:33:13.513Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
    "episodes": [
+    {
+     "guid": "jump_plus:episode:9253191257982514999",
+     "title": "[76話]英雄機関",
+     "url": "https://shonenjumpplus.com/episode/9253191257982514999",
+     "date": "2026-11-28T15:00:00.000Z",
+     "firstSeen": "2026-11-28T18:33:13.513Z"
+    },
     {
      "guid": "jump_plus:episode:9253191257737711439",
      "title": "[75話]英雄機関",
@@ -17,13 +24,6 @@
      "url": "https://shonenjumpplus.com/episode/9253191257689746384",
      "date": "2026-11-07T15:00:00.000Z",
      "firstSeen": "2026-11-07T16:39:54.790Z"
-    },
-    {
-     "guid": "jump_plus:episode:9253191257382361704",
-     "title": "[73話]英雄機関",
-     "url": "https://shonenjumpplus.com/episode/9253191257382361704",
-     "date": "2026-10-24T15:00:00.000Z",
-     "firstSeen": "2026-10-25T01:52:33.267Z"
     },
     {
      "guid": "jump_plus:episode:17106567263566705504",
@@ -1216,6 +1216,15 @@
  },
  "found": [
   {
+   "key": "https://shonenjumpplus.com/episode/9253191258174208955",
+   "kind": "oneshot",
+   "site": "ジャンプ+",
+   "series": "武器にしなよ水野っち！/2026年10月期ブロンズルーキー賞",
+   "title": "武器にしなよ水野っち！/2026年10月期ブロンズルーキー賞",
+   "url": "https://shonenjumpplus.com/episode/9253191258174208955",
+   "firstSeen": "2026-11-28T18:33:13.513Z"
+  },
+  {
    "key": "https://tonarinoyj.jp/episode/12207421984544056515",
    "kind": "oneshot",
    "site": "となりのYJ",
@@ -1475,15 +1484,6 @@
    "title": "ニニョ・サーカス",
    "url": "https://www.sunday-webry.com/episode/12207421984439794136",
    "firstSeen": "2026-11-14T16:46:05.989Z"
-  },
-  {
-   "key": "https://shonenjumpplus.com/episode/9253191257737710940",
-   "kind": "oneshot",
-   "site": "ジャンプ+",
-   "series": "これから死ぬ",
-   "title": "これから死ぬ",
-   "url": "https://shonenjumpplus.com/episode/9253191257737710940",
-   "firstSeen": "2026-11-13T18:11:17.203Z"
   }
  ]
 }
