@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T18:33:13.513Z",
+ "updatedAt": "2026-11-29T04:04:15.679Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -911,6 +911,13 @@
    "name": "ポッピン・ポッピン・ペナルティ",
    "episodes": [
     {
+     "guid": "comicdays:episode:12207421984485182738",
+     "title": "第１２.５話　オマケ",
+     "url": "https://comic-days.com/episode/12207421984485182738",
+     "date": "2026-11-29T03:00:00.000Z",
+     "firstSeen": "2026-11-29T04:04:15.679Z"
+    },
+    {
      "guid": "comicdays:episode:12207421983858385581",
      "title": "第１１話　所長のとある1日。",
      "url": "https://comic-days.com/episode/12207421983858385581",
@@ -1216,6 +1223,15 @@
  },
  "found": [
   {
+   "key": "https://tonarinoyj.jp/episode/12207421984544056523",
+   "kind": "oneshot",
+   "site": "となりのYJ",
+   "series": "君はローカルスーパーアイドル",
+   "title": "[テーマ読切：おねえさん] 君はローカルスーパーアイドル",
+   "url": "https://tonarinoyj.jp/episode/12207421984544056523",
+   "firstSeen": "2026-11-29T04:04:15.679Z"
+  },
+  {
    "key": "https://shonenjumpplus.com/episode/9253191258174208955",
    "kind": "oneshot",
    "site": "ジャンプ+",
@@ -1474,15 +1490,6 @@
    "series": "ファンタズマリリィ",
    "title": "[1話]ファンタズマリリィ",
    "url": "https://shonenjumpplus.com/episode/9253191257737711313",
-   "firstSeen": "2026-11-14T16:46:05.989Z"
-  },
-  {
-   "key": "https://www.sunday-webry.com/episode/12207421984439794136",
-   "kind": "oneshot",
-   "site": "サンデーうぇぶり",
-   "series": "ニニョ・サーカス",
-   "title": "ニニョ・サーカス",
-   "url": "https://www.sunday-webry.com/episode/12207421984439794136",
    "firstSeen": "2026-11-14T16:46:05.989Z"
   }
  ]
