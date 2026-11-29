@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T04:04:15.679Z",
+ "updatedAt": "2026-11-29T18:55:35.249Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -205,6 +205,13 @@
    "name": "魔寄りの学校",
    "episodes": [
     {
+     "guid": "jump_plus:episode:9253191258174207256",
+     "title": "[11話]魔寄りの学校",
+     "url": "https://shonenjumpplus.com/episode/9253191258174207256",
+     "date": "2026-11-29T15:00:00.000Z",
+     "firstSeen": "2026-11-29T18:55:35.249Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191257982513637",
      "title": "[10話]魔寄りの学校",
      "url": "https://shonenjumpplus.com/episode/9253191257982513637",
@@ -230,13 +237,6 @@
      "title": "[7話]魔寄りの学校",
      "url": "https://shonenjumpplus.com/episode/9253191257069547382",
      "date": "2026-10-04T15:00:00.000Z",
-     "firstSeen": null
-    },
-    {
-     "guid": "jump_plus:episode:9253191256672000621",
-     "title": "[6話]魔寄りの学校",
-     "url": "https://shonenjumpplus.com/episode/9253191256672000621",
-     "date": "2026-09-20T15:00:00.000Z",
      "firstSeen": null
     }
    ]
@@ -791,11 +791,11 @@
    "name": "となりの席のヤツがそういう目で見てくる",
    "episodes": [
     {
-     "guid": "sunday_webry:episode:12207421984548200709",
-     "title": "第120話 裸の付き合い",
-     "url": "https://www.sunday-webry.com/episode/12207421984548200709",
-     "date": "2026-11-22T15:00:00.000Z",
-     "firstSeen": "2026-11-22T18:05:59.966Z"
+     "guid": "sunday_webry:episode:12207421984576691330",
+     "title": "第121話 自分の魅力",
+     "url": "https://www.sunday-webry.com/episode/12207421984576691330",
+     "date": "2026-11-29T15:00:00.000Z",
+     "firstSeen": "2026-11-29T18:55:35.249Z"
     },
     {
      "guid": "sunday_webry:episode:12207421984387325811",
@@ -1223,6 +1223,33 @@
  },
  "found": [
   {
+   "key": "https://shonenjumpplus.com/episode/9253191258174207278",
+   "kind": "oneshot",
+   "site": "ジャンプ+",
+   "series": "東河／26年9月期JUMP新世界漫画賞／週刊少年ジャンプ",
+   "title": "東河／26年9月期JUMP新世界漫画賞／週刊少年ジャンプ",
+   "url": "https://shonenjumpplus.com/episode/9253191258174207278",
+   "firstSeen": "2026-11-29T18:55:35.249Z"
+  },
+  {
+   "key": "https://shonenjumpplus.com/episode/9253191258174207291",
+   "kind": "oneshot",
+   "site": "ジャンプ+",
+   "series": "ヒーローグラフィック／26年9月期JUMP新世界漫画賞／週刊少年ジャンプ",
+   "title": "ヒーローグラフィック／26年9月期JUMP新世界漫画賞／週刊少年ジャンプ",
+   "url": "https://shonenjumpplus.com/episode/9253191258174207291",
+   "firstSeen": "2026-11-29T18:55:35.249Z"
+  },
+  {
+   "key": "https://shonenjumpplus.com/episode/9253191258174207173",
+   "kind": "new",
+   "site": "ジャンプ+",
+   "series": "ドウグマ",
+   "title": "[第1話]ドウグマ",
+   "url": "https://shonenjumpplus.com/episode/9253191258174207173",
+   "firstSeen": "2026-11-29T18:55:35.249Z"
+  },
+  {
    "key": "https://tonarinoyj.jp/episode/12207421984544056523",
    "kind": "oneshot",
    "site": "となりのYJ",
@@ -1464,33 +1491,6 @@
    "title": "[1話]ジャンがあぶない！／週刊少年ジャンプ新連載試し読み",
    "url": "https://shonenjumpplus.com/episode/9253191257982513905",
    "firstSeen": "2026-11-17T19:26:55.393Z"
-  },
-  {
-   "key": "https://tonarinoyj.jp/episode/12207421984480485123",
-   "kind": "new",
-   "site": "となりのYJ",
-   "series": "田舎者のおっさんは無自覚に無双する～たった一人で門番をしてたら、いつの間にか最強になっていた～",
-   "title": "[第1話] 田舎者のおっさんは無自覚に無双する～たった一人で門番をしてたら、いつの間にか最強になっていた～",
-   "url": "https://tonarinoyj.jp/episode/12207421984480485123",
-   "firstSeen": "2026-11-17T05:20:58.674Z"
-  },
-  {
-   "key": "https://shonenjumpplus.com/episode/9253191257982513673",
-   "kind": "oneshot",
-   "site": "ジャンプ+",
-   "series": "ステゴロ高校風紀委員",
-   "title": "ステゴロ高校風紀委員",
-   "url": "https://shonenjumpplus.com/episode/9253191257982513673",
-   "firstSeen": "2026-11-16T20:42:05.271Z"
-  },
-  {
-   "key": "https://shonenjumpplus.com/episode/9253191257737711313",
-   "kind": "new",
-   "site": "ジャンプ+",
-   "series": "ファンタズマリリィ",
-   "title": "[1話]ファンタズマリリィ",
-   "url": "https://shonenjumpplus.com/episode/9253191257737711313",
-   "firstSeen": "2026-11-14T16:46:05.989Z"
   }
  ]
 }
