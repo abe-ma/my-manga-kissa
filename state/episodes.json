@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T04:38:26.536Z",
+ "updatedAt": "2026-11-30T23:46:14.559Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -165,18 +165,18 @@
    "name": "MAD",
    "episodes": [
     {
+     "guid": "jump_plus:episode:9253191258174207307",
+     "title": "[59話]MAD",
+     "url": "https://shonenjumpplus.com/episode/9253191258174207307",
+     "date": "2026-11-30T15:00:00.000Z",
+     "firstSeen": "2026-11-30T23:46:14.559Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191257982513698",
      "title": "[58話]MAD",
      "url": "https://shonenjumpplus.com/episode/9253191257982513698",
      "date": "2026-11-16T15:00:00.000Z",
      "firstSeen": "2026-11-16T20:42:05.271Z"
-    },
-    {
-     "guid": "jump_plus:episode:9253191257689745302",
-     "title": "[57話]MAD",
-     "url": "https://shonenjumpplus.com/episode/9253191257689745302",
-     "date": "2026-11-02T15:00:00.000Z",
-     "firstSeen": "2026-11-02T20:32:35.095Z"
     },
     {
      "guid": "jump_plus:episode:9253191257069547559",
@@ -645,11 +645,11 @@
    "name": "吉田だより",
    "episodes": [
     {
-     "guid": "sunday_webry:episode:12207421984530321590",
-     "title": "第6話 吉田の異常な愛情",
-     "url": "https://www.sunday-webry.com/episode/12207421984530321590",
-     "date": "2026-11-16T15:00:00.000Z",
-     "firstSeen": "2026-11-16T20:42:05.271Z"
+     "guid": "sunday_webry:episode:12207421984594403278",
+     "title": "第7話 吉田のさだめ",
+     "url": "https://www.sunday-webry.com/episode/12207421984594403278",
+     "date": "2026-11-30T15:00:00.000Z",
+     "firstSeen": "2026-11-30T23:46:14.559Z"
     },
     {
      "guid": "sunday_webry:episode:12207421984335542897",
@@ -1151,6 +1151,13 @@
    "name": "糸と鎧",
    "episodes": [
     {
+     "guid": "c4af76bd3baf6f55f8ee8ba979e58141",
+     "title": "第１０話　呪いの種",
+     "url": "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7/c4af76bd3baf6f55f8ee8ba979e58141",
+     "date": "2026-11-30T15:00:00.000Z",
+     "firstSeen": "2026-11-30T23:46:14.559Z"
+    },
+    {
      "guid": "093f77da3029f78ad14e3b92558bf8f7",
      "title": "第９話　島からの脱出",
      "url": "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7/093f77da3029f78ad14e3b92558bf8f7",
@@ -1163,13 +1170,6 @@
      "url": "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7/d06dcbfc53b1fe1e3db6d25e3d28cbc1",
      "date": "2026-11-16T15:00:00.000Z",
      "firstSeen": "2026-11-16T20:42:05.271Z"
-    },
-    {
-     "guid": "7fad225c882095e4a93bce98c9af6060",
-     "title": "第７話　マリエットとの約束",
-     "url": "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7/7fad225c882095e4a93bce98c9af6060",
-     "date": "2026-11-09T15:00:00.000Z",
-     "firstSeen": "2026-11-09T21:08:56.920Z"
     },
     {
      "guid": "aaa94e7c4cf64415bd93917dca910c31",
