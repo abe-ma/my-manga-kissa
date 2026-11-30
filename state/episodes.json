@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T18:55:35.249Z",
+ "updatedAt": "2026-11-30T04:38:26.536Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -1223,6 +1223,15 @@
  },
  "found": [
   {
+   "key": "https://tonarinoyj.jp/episode/12207421984544056532",
+   "kind": "oneshot",
+   "site": "となりのYJ",
+   "series": "陽菜ちゃんとチィ",
+   "title": "[テーマ読切：おねえさん] 陽菜ちゃんとチィ",
+   "url": "https://tonarinoyj.jp/episode/12207421984544056532",
+   "firstSeen": "2026-11-30T04:38:26.536Z"
+  },
+  {
    "key": "https://shonenjumpplus.com/episode/9253191258174207278",
    "kind": "oneshot",
    "site": "ジャンプ+",
@@ -1481,15 +1490,6 @@
    "series": "げにかすり",
    "title": "[第1話]げにかすり",
    "url": "https://shonenjumpplus.com/episode/9253191257799665696",
-   "firstSeen": "2026-11-17T19:26:55.393Z"
-  },
-  {
-   "key": "https://shonenjumpplus.com/episode/9253191257982513905",
-   "kind": "new",
-   "site": "ジャンプ+",
-   "series": "ジャンがあぶない！／週刊少年ジャンプ新連載試し読み",
-   "title": "[1話]ジャンがあぶない！／週刊少年ジャンプ新連載試し読み",
-   "url": "https://shonenjumpplus.com/episode/9253191257982513905",
    "firstSeen": "2026-11-17T19:26:55.393Z"
   }
  ]
