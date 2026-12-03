@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T18:41:39.126Z",
+ "updatedAt": "2026-12-03T22:25:06.588Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -711,11 +711,11 @@
    "name": "神引きのモナーク",
    "episodes": [
     {
-     "guid": "sunday_webry:episode:12207421984576041679",
-     "title": "第27話 タケモトの過去3",
-     "url": "https://www.sunday-webry.com/episode/12207421984576041679",
-     "date": "2026-11-26T15:00:00.000Z",
-     "firstSeen": "2026-11-26T19:53:36.029Z"
+     "guid": "sunday_webry:episode:12207421984606181921",
+     "title": "第28話 過去との境目",
+     "url": "https://www.sunday-webry.com/episode/12207421984606181921",
+     "date": "2026-12-03T15:00:00.000Z",
+     "firstSeen": "2026-12-03T22:25:06.588Z"
     },
     {
      "guid": "sunday_webry:episode:12207421983832812685",
@@ -991,18 +991,18 @@
    "name": "大ハズレだと追放された転生重騎士はゲーム知識で無双する",
    "episodes": [
     {
+     "guid": "95ba00908f3ba615451205166bf44598",
+     "title": "第１８６話",
+     "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B/95ba00908f3ba615451205166bf44598",
+     "date": "2026-11-15T15:00:00.000Z",
+     "firstSeen": "2026-12-03T22:25:06.588Z"
+    },
+    {
      "guid": "41a603e89f0b43db4ba9b6a4ed897b52",
      "title": "第１８５話",
      "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B/41a603e89f0b43db4ba9b6a4ed897b52",
      "date": "2026-11-08T15:00:00.000Z",
      "firstSeen": "2026-11-26T19:53:36.029Z"
-    },
-    {
-     "guid": "970a85c7845a21681e51b8b28d0beeff",
-     "title": "第１８４話",
-     "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B/970a85c7845a21681e51b8b28d0beeff",
-     "date": "2026-10-25T15:00:00.000Z",
-     "firstSeen": "2026-11-20T04:29:39.042Z"
     },
     {
      "guid": "17ed838328d9ff4f6e0c5399547b23dd",
@@ -1085,24 +1085,24 @@
      "firstSeen": "2026-11-06T17:43:25.876Z"
     },
     {
-     "guid": "jump_plus:episode:9253191257382361613",
-     "title": "[第24話]羽鳥と古田の非日常茶飯事",
-     "url": "https://shonenjumpplus.com/episode/9253191257382361613",
-     "date": "2026-10-23T15:00:00.000Z",
+     "guid": "jump_plus:episode:17107094913049140701",
+     "title": "[第4話]羽鳥と古田の非日常茶飯事",
+     "url": "https://shonenjumpplus.com/episode/17107094913049140701",
+     "date": "2026-12-03T15:00:00.000Z",
      "firstSeen": null
     },
     {
-     "guid": "jump_plus:episode:9253191257069548603",
-     "title": "[第23話]羽鳥と古田の非日常茶飯事",
-     "url": "https://shonenjumpplus.com/episode/9253191257069548603",
-     "date": "2026-10-09T15:00:00.000Z",
+     "guid": "jump_plus:episode:17107094912913096874",
+     "title": "[第3話]羽鳥と古田の非日常茶飯事",
+     "url": "https://shonenjumpplus.com/episode/17107094912913096874",
+     "date": "2026-12-03T15:00:00.000Z",
      "firstSeen": null
     },
     {
-     "guid": "jump_plus:episode:9253191256672026054",
-     "title": "[第22話]羽鳥と古田の非日常茶飯事",
-     "url": "https://shonenjumpplus.com/episode/9253191256672026054",
-     "date": "2026-09-25T15:00:00.000Z",
+     "guid": "jump_plus:episode:17107094912913092838",
+     "title": "[第2話]羽鳥と古田の非日常茶飯事",
+     "url": "https://shonenjumpplus.com/episode/17107094912913092838",
+     "date": "2026-12-03T15:00:00.000Z",
      "firstSeen": null
     }
    ]
@@ -1222,6 +1222,42 @@
   }
  },
  "found": [
+  {
+   "key": "https://shonenjumpplus.com/episode/9253191258174207668",
+   "kind": "oneshot",
+   "site": "ジャンプ+",
+   "series": "ベリベリビビリバッドパーリーウェイナイト",
+   "title": "ベリベリビビリバッドパーリーウェイナイト",
+   "url": "https://shonenjumpplus.com/episode/9253191258174207668",
+   "firstSeen": "2026-12-03T22:25:06.588Z"
+  },
+  {
+   "key": "https://tonarinoyj.jp/episode/12207421984582856153",
+   "kind": "oneshot",
+   "site": "となりのYJ",
+   "series": "アネとカメ",
+   "title": "アネとカメ",
+   "url": "https://tonarinoyj.jp/episode/12207421984582856153",
+   "firstSeen": "2026-12-03T22:25:06.588Z"
+  },
+  {
+   "key": "https://tonarinoyj.jp/episode/12207421984566908209",
+   "kind": "oneshot",
+   "site": "となりのYJ",
+   "series": "じっかじや",
+   "title": "じっかじや",
+   "url": "https://tonarinoyj.jp/episode/12207421984566908209",
+   "firstSeen": "2026-12-03T22:25:06.588Z"
+  },
+  {
+   "key": "https://tonarinoyj.jp/episode/12207421984599003841",
+   "kind": "new",
+   "site": "となりのYJ",
+   "series": "ラジオ・パンデミック",
+   "title": "[第1話] ラジオ・パンデミック",
+   "url": "https://tonarinoyj.jp/episode/12207421984599003841",
+   "firstSeen": "2026-12-03T22:25:06.588Z"
+  },
   {
    "key": "https://shonenjumpplus.com/episode/9253191258174207576",
    "kind": "oneshot",
@@ -1455,42 +1491,6 @@
    "title": "[1話]ハーレム勇者伝説",
    "url": "https://shonenjumpplus.com/episode/9253191257982514218",
    "firstSeen": "2026-11-20T18:52:46.763Z"
-  },
-  {
-   "key": "https://tonarinoyj.jp/episode/12207421984531210849",
-   "kind": "new",
-   "site": "となりのYJ",
-   "series": "救世主《メシア》～異世界を救った元勇者が魔物のあふれる現実世界を無双する～",
-   "title": "【出張掲載】隠退した最強暗殺者は辺境の島で静かに暮らしたい【第1話】",
-   "url": "https://tonarinoyj.jp/episode/12207421984531210849",
-   "firstSeen": "2026-11-20T04:29:39.042Z"
-  },
-  {
-   "key": "https://shonenjumpplus.com/episode/9253191257982514030",
-   "kind": "oneshot",
-   "site": "ジャンプ+",
-   "series": "渇欲のウロボロス",
-   "title": "渇欲のウロボロス",
-   "url": "https://shonenjumpplus.com/episode/9253191257982514030",
-   "firstSeen": "2026-11-19T19:12:49.383Z"
-  },
-  {
-   "key": "https://tonarinoyj.jp/episode/12207421984516805695",
-   "kind": "oneshot",
-   "site": "となりのYJ",
-   "series": "ギャル☆飯☆ぱんち",
-   "title": "ギャル☆飯☆ぱんち",
-   "url": "https://tonarinoyj.jp/episode/12207421984516805695",
-   "firstSeen": "2026-11-19T04:39:07.110Z"
-  },
-  {
-   "key": "https://shonenjumpplus.com/episode/9253191257982513915",
-   "kind": "oneshot",
-   "site": "ジャンプ+",
-   "series": "超センター分け",
-   "title": "超センター分け",
-   "url": "https://shonenjumpplus.com/episode/9253191257982513915",
-   "firstSeen": "2026-11-18T19:09:56.240Z"
   }
  ]
 }
