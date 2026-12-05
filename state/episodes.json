@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T04:50:04.304Z",
+ "updatedAt": "2026-12-05T18:59:11.221Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -325,18 +325,18 @@
    "name": "無敵のスバル",
    "episodes": [
     {
+     "guid": "jump_plus:episode:9253191258174207965",
+     "title": "[第30話]無敵のスバル",
+     "url": "https://shonenjumpplus.com/episode/9253191258174207965",
+     "date": "2026-12-05T15:00:00.000Z",
+     "firstSeen": "2026-12-05T18:59:11.221Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191257982514286",
      "title": "[第29話]無敵のスバル",
      "url": "https://shonenjumpplus.com/episode/9253191257982514286",
      "date": "2026-11-21T15:00:00.000Z",
      "firstSeen": "2026-11-21T17:48:12.801Z"
-    },
-    {
-     "guid": "jump_plus:episode:9253191257737711505",
-     "title": "[第28話]無敵のスバル",
-     "url": "https://shonenjumpplus.com/episode/9253191257737711505",
-     "date": "2026-11-14T15:00:00.000Z",
-     "firstSeen": "2026-11-14T16:46:05.989Z"
     },
     {
      "guid": "jump_plus:episode:17107419589536396687",
@@ -1223,6 +1223,15 @@
  },
  "found": [
   {
+   "key": "https://shonenjumpplus.com/episode/9253191258174207924",
+   "kind": "oneshot",
+   "site": "ジャンプ+",
+   "series": "餓車",
+   "title": "餓車",
+   "url": "https://shonenjumpplus.com/episode/9253191258174207924",
+   "firstSeen": "2026-12-05T18:59:11.221Z"
+  },
+  {
    "key": "https://tonarinoyj.jp/episode/12207421984576263567",
    "kind": "oneshot",
    "site": "となりのYJ",
@@ -1482,15 +1491,6 @@
    "title": "DEMON'S REIGN",
    "url": "https://www.sunday-webry.com/episode/12207421984439794931",
    "firstSeen": "2026-11-21T17:48:12.801Z"
-  },
-  {
-   "key": "https://shonenjumpplus.com/episode/9253191257707544121",
-   "kind": "new",
-   "site": "ジャンプ+",
-   "series": "遊☆戯☆王R",
-   "title": "[第1話]遊☆戯☆王R",
-   "url": "https://shonenjumpplus.com/episode/9253191257707544121",
-   "firstSeen": "2026-11-20T18:52:46.763Z"
   }
  ]
 }
