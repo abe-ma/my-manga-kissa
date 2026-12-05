@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T11:44:51.421Z",
+ "updatedAt": "2026-12-05T04:50:04.304Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -1223,6 +1223,15 @@
  },
  "found": [
   {
+   "key": "https://tonarinoyj.jp/episode/12207421984576263567",
+   "kind": "oneshot",
+   "site": "となりのYJ",
+   "series": "竜と天魔",
+   "title": "竜と天魔",
+   "url": "https://tonarinoyj.jp/episode/12207421984576263567",
+   "firstSeen": "2026-12-05T04:50:04.304Z"
+  },
+  {
    "key": "https://tonarinoyj.jp/episode/12207421984576263558",
    "kind": "oneshot",
    "site": "となりのYJ",
@@ -1481,15 +1490,6 @@
    "series": "遊☆戯☆王R",
    "title": "[第1話]遊☆戯☆王R",
    "url": "https://shonenjumpplus.com/episode/9253191257707544121",
-   "firstSeen": "2026-11-20T18:52:46.763Z"
-  },
-  {
-   "key": "https://shonenjumpplus.com/episode/9253191258019059687",
-   "kind": "new",
-   "site": "ジャンプ+",
-   "series": "遊☆戯☆王GX",
-   "title": "[第1話]遊☆戯☆王GX",
-   "url": "https://shonenjumpplus.com/episode/9253191258019059687",
    "firstSeen": "2026-11-20T18:52:46.763Z"
   }
  ]
