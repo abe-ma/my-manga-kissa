@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T04:25:12.388Z",
+ "updatedAt": "2026-12-06T18:56:25.113Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -791,11 +791,11 @@
    "name": "となりの席のヤツがそういう目で見てくる",
    "episodes": [
     {
-     "guid": "sunday_webry:episode:12207421984576691330",
-     "title": "第121話 自分の魅力",
-     "url": "https://www.sunday-webry.com/episode/12207421984576691330",
-     "date": "2026-11-29T15:00:00.000Z",
-     "firstSeen": "2026-11-29T18:55:35.249Z"
+     "guid": "sunday_webry:episode:12207421984611090784",
+     "title": "第122話 兄妹仲",
+     "url": "https://www.sunday-webry.com/episode/12207421984611090784",
+     "date": "2026-12-06T15:00:00.000Z",
+     "firstSeen": "2026-12-06T18:56:25.113Z"
     },
     {
      "guid": "sunday_webry:episode:12207421984387325811",
@@ -1223,6 +1223,15 @@
  },
  "found": [
   {
+   "key": "https://shonenjumpplus.com/episode/9253191258174208013",
+   "kind": "oneshot",
+   "site": "ジャンプ+",
+   "series": "因習村絶対に破壊するボーイの因習",
+   "title": "因習村絶対に破壊するボーイの因習",
+   "url": "https://shonenjumpplus.com/episode/9253191258174208013",
+   "firstSeen": "2026-12-06T18:56:25.113Z"
+  },
+  {
    "key": "https://shonenjumpplus.com/episode/9253191258174207924",
    "kind": "oneshot",
    "site": "ジャンプ+",
@@ -1482,15 +1491,6 @@
    "title": "第1話",
    "url": "https://www.sunday-webry.com/episode/12207421984539609620",
    "firstSeen": "2026-11-22T18:05:59.966Z"
-  },
-  {
-   "key": "https://www.sunday-webry.com/episode/12207421984439794931",
-   "kind": "oneshot",
-   "site": "サンデーうぇぶり",
-   "series": "DEMON'S REIGN",
-   "title": "DEMON'S REIGN",
-   "url": "https://www.sunday-webry.com/episode/12207421984439794931",
-   "firstSeen": "2026-11-21T17:48:12.801Z"
   }
  ]
 }
