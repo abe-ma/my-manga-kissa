@@ -769,7 +769,8 @@
    "sunday_webry:episode:2550912965814192510",
    "sunday_webry:episode:12207421984435787565",
    "sunday_webry:episode:12207421984500100363",
-   "sunday_webry:episode:12207421984549118480"
+   "sunday_webry:episode:12207421984549118480",
+   "sunday_webry:episode:12207421984625808920"
   ],
   "https://www.sunday-webry.com/rss/series/12207421983741787989": [
    "sunday_webry:episode:12207421984355367906",
@@ -1001,7 +1002,9 @@
    "7fad225c882095e4a93bce98c9af6060",
    "d06dcbfc53b1fe1e3db6d25e3d28cbc1",
    "093f77da3029f78ad14e3b92558bf8f7",
-   "c4af76bd3baf6f55f8ee8ba979e58141"
+   "c4af76bd3baf6f55f8ee8ba979e58141",
+   "7f6c080d74e9aa57ee186538d4b87eef",
+   "4e98d9605285b4ef7651526af302c83e"
   ],
   "https://comic-days.com/rss/series/2550912964517490278": [
    "comicdays:episode:12207421984094175994",
@@ -1102,6 +1105,13 @@
   "https://tonarinoyj.jp/episode/12207421984576263558",
   "https://tonarinoyj.jp/episode/12207421984576263567",
   "https://shonenjumpplus.com/episode/9253191258174207924",
-  "https://shonenjumpplus.com/episode/9253191258174208013"
+  "https://shonenjumpplus.com/episode/9253191258174208013",
+  "https://www.sunday-webry.com/episode/12207421984598682340",
+  "https://www.sunday-webry.com/episode/12207421984598734663",
+  "https://www.sunday-webry.com/episode/12207421984598739402",
+  "https://www.sunday-webry.com/episode/12207421984598749968",
+  "https://www.sunday-webry.com/episode/12207421984598754783",
+  "https://www.sunday-webry.com/episode/12207421984598766189",
+  "https://www.sunday-webry.com/episode/12207421984598777241"
  ]
 }

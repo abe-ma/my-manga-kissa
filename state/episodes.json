@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T04:46:03.475Z",
+ "updatedAt": "2026-12-08T00:06:01.111Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -831,11 +831,11 @@
    "name": "#ギャルとギャルの百合",
    "episodes": [
     {
-     "guid": "sunday_webry:episode:12207421984549118480",
-     "title": "#31 #足したかったのよ",
-     "url": "https://www.sunday-webry.com/episode/12207421984549118480",
-     "date": "2026-11-23T15:00:00.000Z",
-     "firstSeen": "2026-11-23T22:16:32.695Z"
+     "guid": "sunday_webry:episode:12207421984625808920",
+     "title": "#32 #しましょう",
+     "url": "https://www.sunday-webry.com/episode/12207421984625808920",
+     "date": "2026-12-07T15:00:00.000Z",
+     "firstSeen": "2026-12-08T00:06:01.111Z"
     },
     {
      "guid": "sunday_webry:episode:2551460909968584080",
@@ -1151,6 +1151,20 @@
    "name": "糸と鎧",
    "episodes": [
     {
+     "guid": "7f6c080d74e9aa57ee186538d4b87eef",
+     "title": "単行本宣伝話",
+     "url": "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7/7f6c080d74e9aa57ee186538d4b87eef",
+     "date": "2026-12-07T15:00:00.000Z",
+     "firstSeen": "2026-12-08T00:06:01.111Z"
+    },
+    {
+     "guid": "4e98d9605285b4ef7651526af302c83e",
+     "title": "第１１話　ダンの決意",
+     "url": "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7/4e98d9605285b4ef7651526af302c83e",
+     "date": "2026-12-07T15:00:00.000Z",
+     "firstSeen": "2026-12-08T00:06:01.111Z"
+    },
+    {
      "guid": "c4af76bd3baf6f55f8ee8ba979e58141",
      "title": "第１０話　呪いの種",
      "url": "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7/c4af76bd3baf6f55f8ee8ba979e58141",
@@ -1170,20 +1184,6 @@
      "url": "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7/d06dcbfc53b1fe1e3db6d25e3d28cbc1",
      "date": "2026-11-16T15:00:00.000Z",
      "firstSeen": "2026-11-16T20:42:05.271Z"
-    },
-    {
-     "guid": "aaa94e7c4cf64415bd93917dca910c31",
-     "title": "第３話　疎まれし惨禍",
-     "url": "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7/aaa94e7c4cf64415bd93917dca910c31",
-     "date": "2026-10-12T15:00:00.000Z",
-     "firstSeen": null
-    },
-    {
-     "guid": "092e6ab9741da24387d72e7197764942",
-     "title": "第２話　勇敢な解呪師",
-     "url": "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7/092e6ab9741da24387d72e7197764942",
-     "date": "2026-10-05T15:00:00.000Z",
-     "firstSeen": null
     }
    ]
   },
@@ -1222,6 +1222,69 @@
   }
  },
  "found": [
+  {
+   "key": "https://www.sunday-webry.com/episode/12207421984598682340",
+   "kind": "oneshot",
+   "site": "サンデーうぇぶり",
+   "series": "ワンサイズ",
+   "title": "ワンサイズ",
+   "url": "https://www.sunday-webry.com/episode/12207421984598682340",
+   "firstSeen": "2026-12-08T00:06:01.111Z"
+  },
+  {
+   "key": "https://www.sunday-webry.com/episode/12207421984598734663",
+   "kind": "oneshot",
+   "site": "サンデーうぇぶり",
+   "series": "空白時代の王",
+   "title": "空白時代の王",
+   "url": "https://www.sunday-webry.com/episode/12207421984598734663",
+   "firstSeen": "2026-12-08T00:06:01.111Z"
+  },
+  {
+   "key": "https://www.sunday-webry.com/episode/12207421984598739402",
+   "kind": "oneshot",
+   "site": "サンデーうぇぶり",
+   "series": "纏うは品格",
+   "title": "纏うは品格",
+   "url": "https://www.sunday-webry.com/episode/12207421984598739402",
+   "firstSeen": "2026-12-08T00:06:01.111Z"
+  },
+  {
+   "key": "https://www.sunday-webry.com/episode/12207421984598749968",
+   "kind": "oneshot",
+   "site": "サンデーうぇぶり",
+   "series": "お仕事は正装で",
+   "title": "お仕事は正装で",
+   "url": "https://www.sunday-webry.com/episode/12207421984598749968",
+   "firstSeen": "2026-12-08T00:06:01.111Z"
+  },
+  {
+   "key": "https://www.sunday-webry.com/episode/12207421984598754783",
+   "kind": "oneshot",
+   "site": "サンデーうぇぶり",
+   "series": "黒うさぎとお巡りさん",
+   "title": "黒うさぎとお巡りさん",
+   "url": "https://www.sunday-webry.com/episode/12207421984598754783",
+   "firstSeen": "2026-12-08T00:06:01.111Z"
+  },
+  {
+   "key": "https://www.sunday-webry.com/episode/12207421984598766189",
+   "kind": "oneshot",
+   "site": "サンデーうぇぶり",
+   "series": "放課後刺激倶楽部",
+   "title": "放課後刺激倶楽部",
+   "url": "https://www.sunday-webry.com/episode/12207421984598766189",
+   "firstSeen": "2026-12-08T00:06:01.111Z"
+  },
+  {
+   "key": "https://www.sunday-webry.com/episode/12207421984598777241",
+   "kind": "oneshot",
+   "site": "サンデーうぇぶり",
+   "series": "二人の欲しいモノ",
+   "title": "二人の欲しいモノ",
+   "url": "https://www.sunday-webry.com/episode/12207421984598777241",
+   "firstSeen": "2026-12-08T00:06:01.111Z"
+  },
   {
    "key": "https://shonenjumpplus.com/episode/9253191258174208013",
    "kind": "oneshot",
@@ -1428,69 +1491,6 @@
    "title": "高嶺の花たれ 秘河白蓮",
    "url": "https://tonarinoyj.jp/episode/12207421984454510603",
    "firstSeen": "2026-11-25T05:45:31.654Z"
-  },
-  {
-   "key": "https://tonarinoyj.jp/episode/12207421984544056494",
-   "kind": "oneshot",
-   "site": "となりのYJ",
-   "series": "♡劇薬お姉さん♡",
-   "title": "[テーマ読切：おねえさん] ♡劇薬お姉さん♡",
-   "url": "https://tonarinoyj.jp/episode/12207421984544056494",
-   "firstSeen": "2026-11-25T05:45:31.654Z"
-  },
-  {
-   "key": "https://shonenjumpplus.com/episode/9253191257982514560",
-   "kind": "new",
-   "site": "ジャンプ+",
-   "series": "少女奴隷商のおっさん",
-   "title": "[第1話]少女奴隷商のおっさん",
-   "url": "https://shonenjumpplus.com/episode/9253191257982514560",
-   "firstSeen": "2026-11-24T20:54:40.139Z"
-  },
-  {
-   "key": "https://shonenjumpplus.com/episode/9253191257982514652",
-   "kind": "new",
-   "site": "ジャンプ+",
-   "series": "銀座裏通り交番の日月さん／週刊少年ジャンプ新連載試し読み",
-   "title": "[1話]銀座裏通り交番の日月さん／週刊少年ジャンプ新連載試し読み",
-   "url": "https://shonenjumpplus.com/episode/9253191257982514652",
-   "firstSeen": "2026-11-24T20:54:40.139Z"
-  },
-  {
-   "key": "https://tonarinoyj.jp/episode/12207421984544056481",
-   "kind": "oneshot",
-   "site": "となりのYJ",
-   "series": "キミの理想はむずかしい",
-   "title": "[テーマ読切：おねえさん] キミの理想は理想は難しい",
-   "url": "https://tonarinoyj.jp/episode/12207421984544056481",
-   "firstSeen": "2026-11-24T07:11:57.704Z"
-  },
-  {
-   "key": "https://shonenjumpplus.com/episode/9253191257982514437",
-   "kind": "oneshot",
-   "site": "ジャンプ+",
-   "series": "手繋ぎ行者／ジャンプ＋漫画賞2026年7-8月期",
-   "title": "手繋ぎ行者／ジャンプ＋漫画賞2026年7-8月期",
-   "url": "https://shonenjumpplus.com/episode/9253191257982514437",
-   "firstSeen": "2026-11-23T22:16:32.695Z"
-  },
-  {
-   "key": "https://shonenjumpplus.com/episode/9253191257982514324",
-   "kind": "oneshot",
-   "site": "ジャンプ+",
-   "series": "ラブユアマークス／ジャンプ＋漫画賞2026年7-8月期",
-   "title": "ラブユアマークス／ジャンプ＋漫画賞2026年7-8月期",
-   "url": "https://shonenjumpplus.com/episode/9253191257982514324",
-   "firstSeen": "2026-11-22T18:05:59.966Z"
-  },
-  {
-   "key": "https://www.sunday-webry.com/episode/12207421984539609620",
-   "kind": "new",
-   "site": "サンデーうぇぶり",
-   "series": "あまねくゼロン",
-   "title": "第1話",
-   "url": "https://www.sunday-webry.com/episode/12207421984539609620",
-   "firstSeen": "2026-11-22T18:05:59.966Z"
   }
  ]
 }
