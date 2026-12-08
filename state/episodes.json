@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T00:06:01.111Z",
+ "updatedAt": "2026-12-08T22:07:31.950Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -445,6 +445,13 @@
    "name": "スライム聖女",
    "episodes": [
     {
+     "guid": "tonarino_yj:episode:12207421984610929940",
+     "title": "[第70話] スライム聖女",
+     "url": "https://tonarinoyj.jp/episode/12207421984610929940",
+     "date": "2026-12-08T03:00:00.000Z",
+     "firstSeen": "2026-12-08T22:07:31.950Z"
+    },
+    {
      "guid": "tonarino_yj:episode:12207421984544056477",
      "title": "[第69話] スライム聖女",
      "url": "https://tonarinoyj.jp/episode/12207421984544056477",
@@ -470,13 +477,6 @@
      "title": "[第66話] スライム聖女",
      "url": "https://tonarinoyj.jp/episode/12207421984340720085",
      "date": "2026-10-13T03:00:00.000Z",
-     "firstSeen": null
-    },
-    {
-     "guid": "tonarino_yj:episode:12207421984284937404",
-     "title": "[第65話] スライム聖女",
-     "url": "https://tonarinoyj.jp/episode/12207421984284937404",
-     "date": "2026-09-29T03:00:00.000Z",
      "firstSeen": null
     }
    ]
@@ -565,11 +565,11 @@
    "name": "ロードマギアの弟子",
    "episodes": [
     {
-     "guid": "sunday_webry:episode:12207421984598888850",
-     "title": "第84話 王都の戦い4",
-     "url": "https://www.sunday-webry.com/episode/12207421984598888850",
-     "date": "2026-12-01T15:00:00.000Z",
-     "firstSeen": "2026-12-02T18:41:39.126Z"
+     "guid": "sunday_webry:episode:12207421984630170425",
+     "title": "第85話 王都の戦い5",
+     "url": "https://www.sunday-webry.com/episode/12207421984630170425",
+     "date": "2026-12-08T15:00:00.000Z",
+     "firstSeen": "2026-12-08T22:07:31.950Z"
     },
     {
      "guid": "sunday_webry:episode:12207421984565794740",
@@ -1031,6 +1031,13 @@
    "name": "ファンタズマ・リリィ",
    "episodes": [
     {
+     "guid": "5578366928875420174",
+     "title": "第 129 話",
+     "url": "https://rookie.shonenjump.com/series/zGZPbQ86a78/TWpXKpZn-g4",
+     "date": null,
+     "firstSeen": "2026-12-08T22:07:31.950Z"
+    },
+    {
      "guid": "5578366928875125030",
      "title": "第 128 話",
      "url": "https://rookie.shonenjump.com/series/zGZPbQ86a78/TWpXKpZjeSY",
@@ -1057,13 +1064,6 @@
      "url": "https://rookie.shonenjump.com/series/zGZPbQ86a78/TWpXKpZYdgQ",
      "date": null,
      "firstSeen": "2026-11-16T03:20:32.397Z"
-    },
-    {
-     "guid": "5578366928874045285",
-     "title": "第 124 話",
-     "url": "https://rookie.shonenjump.com/series/zGZPbQ86a78/TWpXKpZS_2U",
-     "date": null,
-     "firstSeen": "2026-11-08T02:50:34.138Z"
     }
    ]
   },
@@ -1111,6 +1111,13 @@
    "name": "エヴァンジェリンは靴を履く",
    "episodes": [
     {
+     "guid": "jump_plus:episode:9253191258174208393",
+     "title": "[13話]エヴァンジェリンは靴を履く",
+     "url": "https://shonenjumpplus.com/episode/9253191258174208393",
+     "date": "2026-12-08T15:00:00.000Z",
+     "firstSeen": "2026-12-08T22:07:31.950Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191258174207507",
      "title": "[12話]エヴァンジェリンは靴を履く",
      "url": "https://shonenjumpplus.com/episode/9253191258174207507",
@@ -1137,13 +1144,6 @@
      "url": "https://shonenjumpplus.com/episode/9253191257737707418",
      "date": "2026-11-10T15:00:00.000Z",
      "firstSeen": "2026-11-10T18:20:34.625Z"
-    },
-    {
-     "guid": "jump_plus:episode:9253191257689745661",
-     "title": "[8話]エヴァンジェリンは靴を履く",
-     "url": "https://shonenjumpplus.com/episode/9253191257689745661",
-     "date": "2026-11-03T15:00:00.000Z",
-     "firstSeen": "2026-11-03T18:07:09.108Z"
     }
    ]
   },
@@ -1191,18 +1191,18 @@
    "name": "絶対死なないステラ姫",
    "episodes": [
     {
+     "guid": "comicdays:episode:12207421984094176012",
+     "title": "第２５話　絶対味を妥協しない(後編)①",
+     "url": "https://comic-days.com/episode/12207421984094176012",
+     "date": "2026-12-07T15:00:00.000Z",
+     "firstSeen": "2026-12-08T22:07:31.950Z"
+    },
+    {
      "guid": "comicdays:episode:12207421984094176008",
      "title": "第２５話　絶対味を妥協しない(前編)②",
      "url": "https://comic-days.com/episode/12207421984094176008",
      "date": "2026-11-30T15:00:00.000Z",
      "firstSeen": "2026-12-01T12:27:49.083Z"
-    },
-    {
-     "guid": "comicdays:episode:12207421984094176005",
-     "title": "第２５話　絶対味を妥協しない(前編)①",
-     "url": "https://comic-days.com/episode/12207421984094176005",
-     "date": "2026-11-23T15:00:00.000Z",
-     "firstSeen": "2026-11-24T07:11:57.704Z"
     },
     {
      "guid": "comicdays:episode:2550912964546522823",
@@ -1222,6 +1222,24 @@
   }
  },
  "found": [
+  {
+   "key": "https://shonenjumpplus.com/episode/9253191258174208273",
+   "kind": "new",
+   "site": "ジャンプ+",
+   "series": "地球は楽しいおもちゃ箱",
+   "title": "[第1話]地球は楽しいおもちゃ箱",
+   "url": "https://shonenjumpplus.com/episode/9253191258174208273",
+   "firstSeen": "2026-12-08T22:07:31.950Z"
+  },
+  {
+   "key": "https://www.sunday-webry.com/episode/12207421984625127184",
+   "kind": "oneshot",
+   "site": "サンデーうぇぶり",
+   "series": "ノゾキミキル",
+   "title": "ノゾキミキル",
+   "url": "https://www.sunday-webry.com/episode/12207421984625127184",
+   "firstSeen": "2026-12-08T22:07:31.950Z"
+  },
   {
    "key": "https://www.sunday-webry.com/episode/12207421984598682340",
    "kind": "oneshot",
@@ -1473,24 +1491,6 @@
    "title": "朝飯前の師弟",
    "url": "https://tonarinoyj.jp/episode/12207421984544056543",
    "firstSeen": "2026-11-26T05:36:11.827Z"
-  },
-  {
-   "key": "https://tonarinoyj.jp/episode/12207421984544056504",
-   "kind": "oneshot",
-   "site": "となりのYJ",
-   "series": "春はめぐる",
-   "title": "[テーマ読切：おねえさん] 春はめぐる",
-   "url": "https://tonarinoyj.jp/episode/12207421984544056504",
-   "firstSeen": "2026-11-26T05:36:11.827Z"
-  },
-  {
-   "key": "https://tonarinoyj.jp/episode/12207421984454510603",
-   "kind": "oneshot",
-   "site": "となりのYJ",
-   "series": "高嶺の花たれ 秘河白蓮",
-   "title": "高嶺の花たれ 秘河白蓮",
-   "url": "https://tonarinoyj.jp/episode/12207421984454510603",
-   "firstSeen": "2026-11-25T05:45:31.654Z"
   }
  ]
 }

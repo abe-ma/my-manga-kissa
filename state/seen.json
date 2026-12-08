@@ -371,7 +371,8 @@
    "tonarino_yj:episode:14079602755535964377",
    "tonarino_yj:episode:12207421984415780108",
    "tonarino_yj:episode:12207421984480485127",
-   "tonarino_yj:episode:12207421984544056477"
+   "tonarino_yj:episode:12207421984544056477",
+   "tonarino_yj:episode:12207421984610929940"
   ],
   "https://tonarinoyj.jp/rss/series/2550912966036143710": [
    "tonarino_yj:episode:12207421984436708474",
@@ -536,7 +537,8 @@
    "sunday_webry:episode:12207421984504574421",
    "sunday_webry:episode:12207421984535973165",
    "sunday_webry:episode:12207421984565794740",
-   "sunday_webry:episode:12207421984598888850"
+   "sunday_webry:episode:12207421984598888850",
+   "sunday_webry:episode:12207421984630170425"
   ],
   "https://www.sunday-webry.com/rss/series/12207421983634708480": [
    "sunday_webry:episode:12207421984416966188",
@@ -948,7 +950,8 @@
    "5578366928874403332",
    "5578366928874612546",
    "5578366928874786704",
-   "5578366928875125030"
+   "5578366928875125030",
+   "5578366928875420174"
   ],
   "https://shonenjumpplus.com/rss/series/17107094912731745089": [
    "jump_plus:episode:9253191257382361613",
@@ -990,7 +993,8 @@
    "jump_plus:episode:9253191257737707418",
    "jump_plus:episode:9253191257982513879",
    "jump_plus:episode:9253191257982514598",
-   "jump_plus:episode:9253191258174207507"
+   "jump_plus:episode:9253191258174207507",
+   "jump_plus:episode:9253191258174208393"
   ],
   "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7": [
    "5bf099c0ae5511a8be5b7a21a7b04621",
@@ -1014,7 +1018,8 @@
    "comicdays:episode:12207421984094175998",
    "comicdays:episode:12207421984094176001",
    "comicdays:episode:12207421984094176005",
-   "comicdays:episode:12207421984094176008"
+   "comicdays:episode:12207421984094176008",
+   "comicdays:episode:12207421984094176012"
   ]
  },
  "discovery": [
@@ -1112,6 +1117,8 @@
   "https://www.sunday-webry.com/episode/12207421984598749968",
   "https://www.sunday-webry.com/episode/12207421984598754783",
   "https://www.sunday-webry.com/episode/12207421984598766189",
-  "https://www.sunday-webry.com/episode/12207421984598777241"
+  "https://www.sunday-webry.com/episode/12207421984598777241",
+  "https://shonenjumpplus.com/episode/9253191258174208273",
+  "https://www.sunday-webry.com/episode/12207421984625127184"
  ]
 }
