@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T08:05:38.089Z",
+ "updatedAt": "2026-12-10T01:09:40.569Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -45,6 +45,13 @@
    "name": "神ヨムふたり",
    "episodes": [
     {
+     "guid": "jump_plus:episode:9253191258174208561",
+     "title": "[第24話]神ヨムふたり",
+     "url": "https://shonenjumpplus.com/episode/9253191258174208561",
+     "date": "2026-12-09T15:00:00.000Z",
+     "firstSeen": "2026-12-10T01:09:40.569Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191257982514716",
      "title": "[第23話]神ヨムふたり",
      "url": "https://shonenjumpplus.com/episode/9253191257982514716",
@@ -57,13 +64,6 @@
      "url": "https://shonenjumpplus.com/episode/9253191257982513990",
      "date": "2026-11-18T15:00:00.000Z",
      "firstSeen": "2026-11-18T19:09:56.240Z"
-    },
-    {
-     "guid": "jump_plus:episode:9253191257689745854",
-     "title": "[第21話]神ヨムふたり",
-     "url": "https://shonenjumpplus.com/episode/9253191257689745854",
-     "date": "2026-11-04T15:00:00.000Z",
-     "firstSeen": "2026-11-04T18:16:34.346Z"
     },
     {
      "guid": "jump_plus:episode:9253191257382361344",
@@ -525,11 +525,11 @@
    "name": "廻天のアルバス",
    "episodes": [
     {
-     "guid": "sunday_webry:episode:12207421984602769723",
-     "title": "第109話 正体",
-     "url": "https://www.sunday-webry.com/episode/12207421984602769723",
-     "date": "2026-12-02T15:00:00.000Z",
-     "firstSeen": "2026-12-02T18:41:39.126Z"
+     "guid": "sunday_webry:episode:12207421984633364242",
+     "title": "第110話 修行",
+     "url": "https://www.sunday-webry.com/episode/12207421984633364242",
+     "date": "2026-12-09T15:00:00.000Z",
+     "firstSeen": "2026-12-10T01:09:40.569Z"
     },
     {
      "guid": "sunday_webry:episode:12207421983608463863",
