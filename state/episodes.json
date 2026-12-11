@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T01:09:40.569Z",
+ "updatedAt": "2026-12-11T03:57:04.917Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -85,6 +85,13 @@
    "name": "世界を繋ぎ尽くすインターネット巫女",
    "episodes": [
     {
+     "guid": "jump_plus:episode:9253191258174208709",
+     "title": "[22話]世界を繋ぎ尽くすインターネット巫女",
+     "url": "https://shonenjumpplus.com/episode/9253191258174208709",
+     "date": "2026-12-10T15:00:00.000Z",
+     "firstSeen": "2026-12-11T03:57:04.917Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191257982514856",
      "title": "[イラスト]世界を繋ぎ尽くすインターネット巫女",
      "url": "https://shonenjumpplus.com/episode/9253191257982514856",
@@ -111,13 +118,6 @@
      "url": "https://shonenjumpplus.com/episode/9253191257538010425",
      "date": "2026-10-29T15:00:00.000Z",
      "firstSeen": "2026-10-29T17:07:19.742Z"
-    },
-    {
-     "guid": "jump_plus:episode:9253191257382361486",
-     "title": "[18話]世界を繋ぎ尽くすインターネット巫女",
-     "url": "https://shonenjumpplus.com/episode/9253191257382361486",
-     "date": "2026-10-22T15:00:00.000Z",
-     "firstSeen": null
     }
    ]
   },
@@ -365,6 +365,13 @@
    "name": "つづら先輩は元カノだから",
    "episodes": [
     {
+     "guid": "tonarino_yj:episode:12207421984610929973",
+     "title": "[第17話] つづら先輩は元カノだから",
+     "url": "https://tonarinoyj.jp/episode/12207421984610929973",
+     "date": "2026-12-11T03:00:00.000Z",
+     "firstSeen": "2026-12-11T03:57:04.917Z"
+    },
+    {
      "guid": "tonarino_yj:episode:12207421984593263337",
      "title": "[第16話] つづら先輩は元カノだから",
      "url": "https://tonarinoyj.jp/episode/12207421984593263337",
@@ -391,19 +398,19 @@
      "url": "https://tonarinoyj.jp/episode/12207421984486492576",
      "date": "2026-11-13T03:00:00.000Z",
      "firstSeen": "2026-11-13T03:43:18.597Z"
-    },
-    {
-     "guid": "tonarino_yj:episode:12207421984477313974",
-     "title": "[第14話] つづら先輩は元カノだから",
-     "url": "https://tonarinoyj.jp/episode/12207421984477313974",
-     "date": "2026-11-06T03:00:00.000Z",
-     "firstSeen": "2026-11-06T03:47:45.492Z"
     }
    ]
   },
   "https://tonarinoyj.jp/rss/series/12207421984080772880": {
    "name": "魔王さまの金曜日",
    "episodes": [
+    {
+     "guid": "tonarino_yj:episode:12207421984625748087",
+     "title": "[第8話] 魔王さまの金曜日",
+     "url": "https://tonarinoyj.jp/episode/12207421984625748087",
+     "date": "2026-12-11T03:00:00.000Z",
+     "firstSeen": "2026-12-11T03:57:04.917Z"
+    },
     {
      "guid": "tonarino_yj:episode:12207421984537962111",
      "title": "[第7話] 魔王さまの金曜日",
@@ -430,13 +437,6 @@
      "title": "[第4話] 魔王さまの金曜日",
      "url": "https://tonarinoyj.jp/episode/12207421984313187323",
      "date": "2026-10-02T03:00:00.000Z",
-     "firstSeen": null
-    },
-    {
-     "guid": "tonarino_yj:episode:12207421984250783485",
-     "title": "[第3話] 魔王さまの金曜日",
-     "url": "https://tonarinoyj.jp/episode/12207421984250783485",
-     "date": "2026-09-18T03:00:00.000Z",
      "firstSeen": null
     }
    ]
@@ -485,6 +485,13 @@
    "name": "東京KINOKO〜世界ランキング1位のコミュ力最弱JK〜",
    "episodes": [
     {
+     "guid": "tonarino_yj:episode:12207421984633758660",
+     "title": "[第33話] 東京KINOKO〜世界ランキング1位のコミュ力最弱JK〜",
+     "url": "https://tonarinoyj.jp/episode/12207421984633758660",
+     "date": "2026-12-11T03:00:00.000Z",
+     "firstSeen": "2026-12-11T03:57:04.917Z"
+    },
+    {
      "guid": "tonarino_yj:episode:12207421984570878707",
      "title": "[第32話] 東京KINOKO〜世界ランキング1位のコミュ力最弱JK〜",
      "url": "https://tonarinoyj.jp/episode/12207421984570878707",
@@ -510,13 +517,6 @@
      "title": "[年賀イラスト] 東京KINOKO〜世界ランキング1位のコミュ力最弱JK〜",
      "url": "https://tonarinoyj.jp/episode/2551460909942164846",
      "date": "2026-01-01T03:00:00.000Z",
-     "firstSeen": null
-    },
-    {
-     "guid": "tonarino_yj:episode:2551460909942164840",
-     "title": "[オマケイラスト] 東京KINOKO〜世界ランキング1位のコミュ力最弱JK〜",
-     "url": "https://tonarinoyj.jp/episode/2551460909942164840",
-     "date": "2025-12-26T03:00:00.000Z",
      "firstSeen": null
     }
    ]
@@ -1223,6 +1223,42 @@
  },
  "found": [
   {
+   "key": "https://shonenjumpplus.com/episode/9253191258174208609",
+   "kind": "new",
+   "site": "ジャンプ+",
+   "series": "岡ラブ～岡野蓮奈のラブリーライフ～",
+   "title": "[第1話]岡ラブ～岡野蓮奈のラブリーライフ～",
+   "url": "https://shonenjumpplus.com/episode/9253191258174208609",
+   "firstSeen": "2026-12-11T03:57:04.917Z"
+  },
+  {
+   "key": "https://www.sunday-webry.com/episode/12207421984629626256",
+   "kind": "new",
+   "site": "サンデーうぇぶり",
+   "series": "法医昆虫学者 赤堀涼子の捜査ノート",
+   "title": "第1話 コラボレーション",
+   "url": "https://www.sunday-webry.com/episode/12207421984629626256",
+   "firstSeen": "2026-12-11T03:57:04.917Z"
+  },
+  {
+   "key": "https://tonarinoyj.jp/episode/12207421984607262439",
+   "kind": "oneshot",
+   "site": "となりのYJ",
+   "series": "俺の妻がパパすぎる！",
+   "title": "俺の妻がパパすぎる！",
+   "url": "https://tonarinoyj.jp/episode/12207421984607262439",
+   "firstSeen": "2026-12-11T03:57:04.917Z"
+  },
+  {
+   "key": "https://tonarinoyj.jp/episode/12207421984603220605",
+   "kind": "oneshot",
+   "site": "となりのYJ",
+   "series": "笑う門には",
+   "title": "笑う門には",
+   "url": "https://tonarinoyj.jp/episode/12207421984603220605",
+   "firstSeen": "2026-12-11T03:57:04.917Z"
+  },
+  {
    "key": "https://shonenjumpplus.com/episode/9253191258174208273",
    "kind": "new",
    "site": "ジャンプ+",
@@ -1455,42 +1491,6 @@
    "title": "武器にしなよ水野っち！/2026年10月期ブロンズルーキー賞",
    "url": "https://shonenjumpplus.com/episode/9253191258174208955",
    "firstSeen": "2026-11-28T18:33:13.513Z"
-  },
-  {
-   "key": "https://tonarinoyj.jp/episode/12207421984544056515",
-   "kind": "oneshot",
-   "site": "となりのYJ",
-   "series": "ヒミツの遊びは煙のなかで",
-   "title": "[テーマ読切：おねえさん] ヒミツの遊びは煙の中で",
-   "url": "https://tonarinoyj.jp/episode/12207421984544056515",
-   "firstSeen": "2026-11-28T05:05:48.653Z"
-  },
-  {
-   "key": "https://tonarinoyj.jp/episode/12207421984544056511",
-   "kind": "oneshot",
-   "site": "となりのYJ",
-   "series": "おねえさん舐めないで",
-   "title": "[テーマ読切：おねえさん] おねえさん舐めないで",
-   "url": "https://tonarinoyj.jp/episode/12207421984544056511",
-   "firstSeen": "2026-11-27T05:29:42.619Z"
-  },
-  {
-   "key": "https://shonenjumpplus.com/episode/9253191257982514778",
-   "kind": "oneshot",
-   "site": "ジャンプ+",
-   "series": "不倫男殺す同盟",
-   "title": "不倫男殺す同盟",
-   "url": "https://shonenjumpplus.com/episode/9253191257982514778",
-   "firstSeen": "2026-11-26T19:53:36.029Z"
-  },
-  {
-   "key": "https://tonarinoyj.jp/episode/12207421984544056543",
-   "kind": "oneshot",
-   "site": "となりのYJ",
-   "series": "朝飯前の師弟",
-   "title": "朝飯前の師弟",
-   "url": "https://tonarinoyj.jp/episode/12207421984544056543",
-   "firstSeen": "2026-11-26T05:36:11.827Z"
   }
  ]
 }
