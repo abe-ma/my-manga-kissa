@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T03:57:04.917Z",
+ "updatedAt": "2026-12-12T03:48:43.712Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -245,6 +245,13 @@
    "name": "SATANICA",
    "episodes": [
     {
+     "guid": "jump_plus:episode:9253191258174208820",
+     "title": "[18.5話]SATANICA",
+     "url": "https://shonenjumpplus.com/episode/9253191258174208820",
+     "date": "2026-12-11T15:00:00.000Z",
+     "firstSeen": "2026-12-12T03:48:43.712Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191257982514940",
      "title": "[18話]SATANICA",
      "url": "https://shonenjumpplus.com/episode/9253191257982514940",
@@ -270,13 +277,6 @@
      "title": "[15話]SATANICA",
      "url": "https://shonenjumpplus.com/episode/9253191257227141174",
      "date": "2026-10-16T15:00:00.000Z",
-     "firstSeen": null
-    },
-    {
-     "guid": "jump_plus:episode:9253191256784142639",
-     "title": "[14話]SATANICA",
-     "url": "https://shonenjumpplus.com/episode/9253191256784142639",
-     "date": "2026-10-02T15:00:00.000Z",
      "firstSeen": null
     }
    ]
@@ -871,6 +871,13 @@
    "name": "魔王さま、リリリベンジ！",
    "episodes": [
     {
+     "guid": "sunday_webry:episode:12207421984642117355",
+     "title": "おまけ",
+     "url": "https://www.sunday-webry.com/episode/12207421984642117355",
+     "date": "2026-12-11T15:00:00.000Z",
+     "firstSeen": "2026-12-12T03:48:43.712Z"
+    },
+    {
      "guid": "sunday_webry:episode:12207421984576754283",
      "title": "第15話 魔王さま、尋問中！",
      "url": "https://www.sunday-webry.com/episode/12207421984576754283",
@@ -896,13 +903,6 @@
      "title": "第3話 しゃる・うぃー・初デート！",
      "url": "https://www.sunday-webry.com/episode/12207421983805413985",
      "date": "2026-06-05T15:00:00.000Z",
-     "firstSeen": null
-    },
-    {
-     "guid": "sunday_webry:episode:12207421983777939042",
-     "title": "第2話 うそつき、かけひき、第一歩!",
-     "url": "https://www.sunday-webry.com/episode/12207421983777939042",
-     "date": "2026-05-29T15:00:00.000Z",
      "firstSeen": null
     }
    ]
@@ -1031,6 +1031,13 @@
    "name": "ファンタズマ・リリィ",
    "episodes": [
     {
+     "guid": "5578366928875627219",
+     "title": "第 130 話",
+     "url": "https://rookie.shonenjump.com/series/zGZPbQ86a78/TWpXKpZrItM",
+     "date": null,
+     "firstSeen": "2026-12-12T03:48:43.712Z"
+    },
+    {
      "guid": "5578366928875420174",
      "title": "第 129 話",
      "url": "https://rookie.shonenjump.com/series/zGZPbQ86a78/TWpXKpZn-g4",
@@ -1057,19 +1064,19 @@
      "url": "https://rookie.shonenjump.com/series/zGZPbQ86a78/TWpXKpZbp0I",
      "date": null,
      "firstSeen": "2026-11-21T04:23:39.349Z"
-    },
-    {
-     "guid": "5578366928874403332",
-     "title": "第 125 話",
-     "url": "https://rookie.shonenjump.com/series/zGZPbQ86a78/TWpXKpZYdgQ",
-     "date": null,
-     "firstSeen": "2026-11-16T03:20:32.397Z"
     }
    ]
   },
   "https://shonenjumpplus.com/rss/series/17107094912731745089": {
    "name": "羽鳥と古田の非日常茶飯事",
    "episodes": [
+    {
+     "guid": "jump_plus:episode:9253191258174208783",
+     "title": "[第26話]羽鳥と古田の非日常茶飯事",
+     "url": "https://shonenjumpplus.com/episode/9253191258174208783",
+     "date": "2026-12-11T15:00:00.000Z",
+     "firstSeen": "2026-12-12T03:48:43.712Z"
+    },
     {
      "guid": "jump_plus:episode:9253191257982514913",
      "title": "[第25話]羽鳥と古田の非日常茶飯事",
@@ -1095,13 +1102,6 @@
      "guid": "jump_plus:episode:17107094912913096874",
      "title": "[第3話]羽鳥と古田の非日常茶飯事",
      "url": "https://shonenjumpplus.com/episode/17107094912913096874",
-     "date": "2026-12-03T15:00:00.000Z",
-     "firstSeen": null
-    },
-    {
-     "guid": "jump_plus:episode:17107094912913092838",
-     "title": "[第2話]羽鳥と古田の非日常茶飯事",
-     "url": "https://shonenjumpplus.com/episode/17107094912913092838",
      "date": "2026-12-03T15:00:00.000Z",
      "firstSeen": null
     }
@@ -1222,6 +1222,24 @@
   }
  },
  "found": [
+  {
+   "key": "https://shonenjumpplus.com/episode/9253191258174208725",
+   "kind": "new",
+   "site": "ジャンプ+",
+   "series": "極東魔導戦区",
+   "title": "[第1話]極東魔導戦区",
+   "url": "https://shonenjumpplus.com/episode/9253191258174208725",
+   "firstSeen": "2026-12-12T03:48:43.712Z"
+  },
+  {
+   "key": "https://www.sunday-webry.com/episode/12207421984629629947",
+   "kind": "new",
+   "site": "サンデーうぇぶり",
+   "series": "葬送のフリーレン 別譚",
+   "title": "第1話 やすらぎの日々 前編",
+   "url": "https://www.sunday-webry.com/episode/12207421984629629947",
+   "firstSeen": "2026-12-12T03:48:43.712Z"
+  },
   {
    "key": "https://shonenjumpplus.com/episode/9253191258174208609",
    "kind": "new",
@@ -1473,24 +1491,6 @@
    "title": "[第1話]ドウグマ",
    "url": "https://shonenjumpplus.com/episode/9253191258174207173",
    "firstSeen": "2026-11-29T18:55:35.249Z"
-  },
-  {
-   "key": "https://tonarinoyj.jp/episode/12207421984544056523",
-   "kind": "oneshot",
-   "site": "となりのYJ",
-   "series": "君はローカルスーパーアイドル",
-   "title": "[テーマ読切：おねえさん] 君はローカルスーパーアイドル",
-   "url": "https://tonarinoyj.jp/episode/12207421984544056523",
-   "firstSeen": "2026-11-29T04:04:15.679Z"
-  },
-  {
-   "key": "https://shonenjumpplus.com/episode/9253191258174208955",
-   "kind": "oneshot",
-   "site": "ジャンプ+",
-   "series": "武器にしなよ水野っち！/2026年10月期ブロンズルーキー賞",
-   "title": "武器にしなよ水野っち！/2026年10月期ブロンズルーキー賞",
-   "url": "https://shonenjumpplus.com/episode/9253191258174208955",
-   "firstSeen": "2026-11-28T18:33:13.513Z"
   }
  ]
 }
