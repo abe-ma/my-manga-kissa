@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T02:25:40.843Z",
+ "updatedAt": "2026-12-14T02:13:41.619Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -205,6 +205,13 @@
    "name": "魔寄りの学校",
    "episodes": [
     {
+     "guid": "jump_plus:episode:9253191258425836634",
+     "title": "[12話]魔寄りの学校",
+     "url": "https://shonenjumpplus.com/episode/9253191258425836634",
+     "date": "2026-12-13T15:00:00.000Z",
+     "firstSeen": "2026-12-14T02:13:41.619Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191258174207256",
      "title": "[11話]魔寄りの学校",
      "url": "https://shonenjumpplus.com/episode/9253191258174207256",
@@ -230,13 +237,6 @@
      "title": "[8話]魔寄りの学校",
      "url": "https://shonenjumpplus.com/episode/9253191257382360887",
      "date": "2026-10-18T15:00:00.000Z",
-     "firstSeen": null
-    },
-    {
-     "guid": "jump_plus:episode:9253191257069547382",
-     "title": "[7話]魔寄りの学校",
-     "url": "https://shonenjumpplus.com/episode/9253191257069547382",
-     "date": "2026-10-04T15:00:00.000Z",
      "firstSeen": null
     }
    ]
@@ -791,6 +791,13 @@
    "name": "となりの席のヤツがそういう目で見てくる",
    "episodes": [
     {
+     "guid": "sunday_webry:episode:12207421984643553742",
+     "title": "最新７巻発売記念イラスト！",
+     "url": "https://www.sunday-webry.com/episode/12207421984643553742",
+     "date": "2026-12-13T15:00:00.000Z",
+     "firstSeen": "2026-12-14T02:13:41.619Z"
+    },
+    {
      "guid": "sunday_webry:episode:12207421984611090784",
      "title": "第122話 兄妹仲",
      "url": "https://www.sunday-webry.com/episode/12207421984611090784",
@@ -816,13 +823,6 @@
      "title": "蔵出しマル秘イラスト",
      "url": "https://www.sunday-webry.com/episode/12207421983619574272",
      "date": "2026-04-19T15:00:00.000Z",
-     "firstSeen": null
-    },
-    {
-     "guid": "sunday_webry:episode:12207421983452544090",
-     "title": "「アニラン2026」祝・第１位！！！！！",
-     "url": "https://www.sunday-webry.com/episode/12207421983452544090",
-     "date": "2026-03-04T06:00:00.000Z",
      "firstSeen": null
     }
    ]
@@ -1179,11 +1179,11 @@
      "firstSeen": "2026-11-23T22:16:32.695Z"
     },
     {
-     "guid": "d06dcbfc53b1fe1e3db6d25e3d28cbc1",
-     "title": "第８話　ダンの希望",
-     "url": "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7/d06dcbfc53b1fe1e3db6d25e3d28cbc1",
-     "date": "2026-11-16T15:00:00.000Z",
-     "firstSeen": "2026-11-16T20:42:05.271Z"
+     "guid": "5bf099c0ae5511a8be5b7a21a7b04621",
+     "title": "第５話　盲信の呪い",
+     "url": "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7/5bf099c0ae5511a8be5b7a21a7b04621",
+     "date": "2026-10-26T15:00:00.000Z",
+     "firstSeen": null
     }
    ]
   },
@@ -1222,6 +1222,15 @@
   }
  },
  "found": [
+  {
+   "key": "https://shonenjumpplus.com/episode/9253191258425836485",
+   "kind": "new",
+   "site": "ジャンプ+",
+   "series": "この恋はファンファーレ",
+   "title": "[第1話]この恋はファンファーレ",
+   "url": "https://shonenjumpplus.com/episode/9253191258425836485",
+   "firstSeen": "2026-12-14T02:13:41.619Z"
+  },
   {
    "key": "https://shonenjumpplus.com/episode/9253191258174208725",
    "kind": "new",
@@ -1481,15 +1490,6 @@
    "series": "ヒーローグラフィック／26年9月期JUMP新世界漫画賞／週刊少年ジャンプ",
    "title": "ヒーローグラフィック／26年9月期JUMP新世界漫画賞／週刊少年ジャンプ",
    "url": "https://shonenjumpplus.com/episode/9253191258174207291",
-   "firstSeen": "2026-11-29T18:55:35.249Z"
-  },
-  {
-   "key": "https://shonenjumpplus.com/episode/9253191258174207173",
-   "kind": "new",
-   "site": "ジャンプ+",
-   "series": "ドウグマ",
-   "title": "[第1話]ドウグマ",
-   "url": "https://shonenjumpplus.com/episode/9253191258174207173",
    "firstSeen": "2026-11-29T18:55:35.249Z"
   }
  ]
