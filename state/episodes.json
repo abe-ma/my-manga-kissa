@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T02:13:41.619Z",
+ "updatedAt": "2026-12-15T08:04:24.100Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -165,18 +165,18 @@
    "name": "MAD",
    "episodes": [
     {
+     "guid": "jump_plus:episode:9253191258425836685",
+     "title": "[60話]MAD",
+     "url": "https://shonenjumpplus.com/episode/9253191258425836685",
+     "date": "2026-12-14T15:00:00.000Z",
+     "firstSeen": "2026-12-15T08:04:24.100Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191258174207307",
      "title": "[59話]MAD",
      "url": "https://shonenjumpplus.com/episode/9253191258174207307",
      "date": "2026-11-30T15:00:00.000Z",
      "firstSeen": "2026-11-30T23:46:14.559Z"
-    },
-    {
-     "guid": "jump_plus:episode:9253191257982513698",
-     "title": "[58話]MAD",
-     "url": "https://shonenjumpplus.com/episode/9253191257982513698",
-     "date": "2026-11-16T15:00:00.000Z",
-     "firstSeen": "2026-11-16T20:42:05.271Z"
     },
     {
      "guid": "jump_plus:episode:9253191257069547559",
@@ -645,11 +645,11 @@
    "name": "吉田だより",
    "episodes": [
     {
-     "guid": "sunday_webry:episode:12207421984594403278",
-     "title": "第7話 吉田のさだめ",
-     "url": "https://www.sunday-webry.com/episode/12207421984594403278",
-     "date": "2026-11-30T15:00:00.000Z",
-     "firstSeen": "2026-11-30T23:46:14.559Z"
+     "guid": "sunday_webry:episode:12207421984655528283",
+     "title": "第8話 吉田東京に立つ",
+     "url": "https://www.sunday-webry.com/episode/12207421984655528283",
+     "date": "2026-12-14T15:00:00.000Z",
+     "firstSeen": "2026-12-15T08:04:24.100Z"
     },
     {
      "guid": "sunday_webry:episode:12207421984335542897",
@@ -1151,6 +1151,13 @@
    "name": "糸と鎧",
    "episodes": [
     {
+     "guid": "4e46e4007ef81953a57e6e1654ab0502",
+     "title": "第１２話　よかった",
+     "url": "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7/4e46e4007ef81953a57e6e1654ab0502",
+     "date": "2026-12-14T15:00:00.000Z",
+     "firstSeen": "2026-12-15T08:04:24.100Z"
+    },
+    {
      "guid": "7f6c080d74e9aa57ee186538d4b87eef",
      "title": "単行本宣伝話",
      "url": "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7/7f6c080d74e9aa57ee186538d4b87eef",
@@ -1172,17 +1179,10 @@
      "firstSeen": "2026-11-30T23:46:14.559Z"
     },
     {
-     "guid": "093f77da3029f78ad14e3b92558bf8f7",
-     "title": "第９話　島からの脱出",
-     "url": "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7/093f77da3029f78ad14e3b92558bf8f7",
-     "date": "2026-11-23T15:00:00.000Z",
-     "firstSeen": "2026-11-23T22:16:32.695Z"
-    },
-    {
-     "guid": "5bf099c0ae5511a8be5b7a21a7b04621",
-     "title": "第５話　盲信の呪い",
-     "url": "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7/5bf099c0ae5511a8be5b7a21a7b04621",
-     "date": "2026-10-26T15:00:00.000Z",
+     "guid": "aaa94e7c4cf64415bd93917dca910c31",
+     "title": "第３話　疎まれし惨禍",
+     "url": "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7/aaa94e7c4cf64415bd93917dca910c31",
+     "date": "2026-10-12T15:00:00.000Z",
      "firstSeen": null
     }
    ]
@@ -1191,18 +1191,18 @@
    "name": "絶対死なないステラ姫",
    "episodes": [
     {
+     "guid": "comicdays:episode:12207421984094176019",
+     "title": "第２５話　絶対味を妥協しない(後編)②",
+     "url": "https://comic-days.com/episode/12207421984094176019",
+     "date": "2026-12-14T15:00:00.000Z",
+     "firstSeen": "2026-12-15T08:04:24.100Z"
+    },
+    {
      "guid": "comicdays:episode:12207421984094176012",
      "title": "第２５話　絶対味を妥協しない(後編)①",
      "url": "https://comic-days.com/episode/12207421984094176012",
      "date": "2026-12-07T15:00:00.000Z",
      "firstSeen": "2026-12-08T22:07:31.950Z"
-    },
-    {
-     "guid": "comicdays:episode:12207421984094176008",
-     "title": "第２５話　絶対味を妥協しない(前編)②",
-     "url": "https://comic-days.com/episode/12207421984094176008",
-     "date": "2026-11-30T15:00:00.000Z",
-     "firstSeen": "2026-12-01T12:27:49.083Z"
     },
     {
      "guid": "comicdays:episode:2550912964546522823",
