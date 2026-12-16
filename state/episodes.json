@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T08:04:24.100Z",
+ "updatedAt": "2026-12-16T04:53:08.784Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -125,6 +125,13 @@
    "name": "ヒトナー",
    "episodes": [
     {
+     "guid": "jump_plus:episode:9253191258425836893",
+     "title": "[番外編2]ヒトナー",
+     "url": "https://shonenjumpplus.com/episode/9253191258425836893",
+     "date": "2026-12-15T15:00:00.000Z",
+     "firstSeen": "2026-12-16T04:53:08.784Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191258174207464",
      "title": "[16話]ヒトナー",
      "url": "https://shonenjumpplus.com/episode/9253191258174207464",
@@ -150,13 +157,6 @@
      "title": "[特別番外編]ヒトナー",
      "url": "https://shonenjumpplus.com/episode/9253191257069547881",
      "date": "2026-10-06T15:00:00.000Z",
-     "firstSeen": null
-    },
-    {
-     "guid": "jump_plus:episode:9253191256672010607",
-     "title": "[13話]ヒトナー",
-     "url": "https://shonenjumpplus.com/episode/9253191256672010607",
-     "date": "2026-09-22T15:00:00.000Z",
      "firstSeen": null
     }
    ]
@@ -565,6 +565,13 @@
    "name": "ロードマギアの弟子",
    "episodes": [
     {
+     "guid": "sunday_webry:episode:12207421984656817257",
+     "title": "おまけ",
+     "url": "https://www.sunday-webry.com/episode/12207421984656817257",
+     "date": "2026-12-15T15:00:00.000Z",
+     "firstSeen": "2026-12-16T04:53:08.784Z"
+    },
+    {
      "guid": "sunday_webry:episode:12207421984630170425",
      "title": "第85話 王都の戦い5",
      "url": "https://www.sunday-webry.com/episode/12207421984630170425",
@@ -590,13 +597,6 @@
      "title": "おまけ",
      "url": "https://www.sunday-webry.com/episode/12207421984373282709",
      "date": "2026-10-13T15:00:00.000Z",
-     "firstSeen": null
-    },
-    {
-     "guid": "sunday_webry:episode:12207421984255374514",
-     "title": "おまけ",
-     "url": "https://www.sunday-webry.com/episode/12207421984255374514",
-     "date": "2026-09-22T15:00:00.000Z",
      "firstSeen": null
     }
    ]
@@ -751,11 +751,11 @@
    "name": "お嬢様系底辺ダンジョン配信者、迷惑系をボコったらバズって伝説になってますわ！？",
    "episodes": [
     {
-     "guid": "sunday_webry:episode:12207421984594195249",
-     "title": "第32話 突撃都心の警視庁",
-     "url": "https://www.sunday-webry.com/episode/12207421984594195249",
-     "date": "2026-12-01T15:00:00.000Z",
-     "firstSeen": "2026-12-02T18:41:39.126Z"
+     "guid": "sunday_webry:episode:12207421984656819409",
+     "title": "第33話 カリンお嬢様の初コラボ",
+     "url": "https://www.sunday-webry.com/episode/12207421984656819409",
+     "date": "2026-12-15T15:00:00.000Z",
+     "firstSeen": "2026-12-16T04:53:08.784Z"
     },
     {
      "guid": "sunday_webry:episode:12207421984565796971",
@@ -1111,6 +1111,13 @@
    "name": "エヴァンジェリンは靴を履く",
    "episodes": [
     {
+     "guid": "jump_plus:episode:9253191258425836948",
+     "title": "[14話]エヴァンジェリンは靴を履く",
+     "url": "https://shonenjumpplus.com/episode/9253191258425836948",
+     "date": "2026-12-15T15:00:00.000Z",
+     "firstSeen": "2026-12-16T04:53:08.784Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191258174208393",
      "title": "[13話]エヴァンジェリンは靴を履く",
      "url": "https://shonenjumpplus.com/episode/9253191258174208393",
@@ -1137,13 +1144,6 @@
      "url": "https://shonenjumpplus.com/episode/9253191257982513879",
      "date": "2026-11-17T15:00:00.000Z",
      "firstSeen": "2026-11-17T19:26:55.393Z"
-    },
-    {
-     "guid": "jump_plus:episode:9253191257737707418",
-     "title": "[9話]エヴァンジェリンは靴を履く",
-     "url": "https://shonenjumpplus.com/episode/9253191257737707418",
-     "date": "2026-11-10T15:00:00.000Z",
-     "firstSeen": "2026-11-10T18:20:34.625Z"
     }
    ]
   },
