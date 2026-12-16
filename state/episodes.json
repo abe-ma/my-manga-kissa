@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T04:53:08.784Z",
+ "updatedAt": "2026-12-16T20:05:07.403Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -45,6 +45,13 @@
    "name": "神ヨムふたり",
    "episodes": [
     {
+     "guid": "jump_plus:episode:9253191258425837097",
+     "title": "[第25話]神ヨムふたり",
+     "url": "https://shonenjumpplus.com/episode/9253191258425837097",
+     "date": "2026-12-16T15:00:00.000Z",
+     "firstSeen": "2026-12-16T20:05:07.403Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191258174208561",
      "title": "[第24話]神ヨムふたり",
      "url": "https://shonenjumpplus.com/episode/9253191258174208561",
@@ -57,13 +64,6 @@
      "url": "https://shonenjumpplus.com/episode/9253191257982514716",
      "date": "2026-11-25T15:00:00.000Z",
      "firstSeen": "2026-11-25T20:15:34.165Z"
-    },
-    {
-     "guid": "jump_plus:episode:9253191257982513990",
-     "title": "[第22話]神ヨムふたり",
-     "url": "https://shonenjumpplus.com/episode/9253191257982513990",
-     "date": "2026-11-18T15:00:00.000Z",
-     "firstSeen": "2026-11-18T19:09:56.240Z"
     },
     {
      "guid": "jump_plus:episode:9253191257382361344",
@@ -513,11 +513,11 @@
      "firstSeen": null
     },
     {
-     "guid": "tonarino_yj:episode:2551460909942164846",
-     "title": "[年賀イラスト] 東京KINOKO〜世界ランキング1位のコミュ力最弱JK〜",
-     "url": "https://tonarinoyj.jp/episode/2551460909942164846",
-     "date": "2026-01-01T03:00:00.000Z",
-     "firstSeen": null
+     "guid": "tonarino_yj:episode:2551460910069494049",
+     "title": "[第14話] 東京KINOKO〜世界ランキング1位のコミュ力最弱JK〜",
+     "url": "https://tonarinoyj.jp/episode/2551460910069494049",
+     "date": "2026-12-16T15:00:00.000Z",
+     "firstSeen": "2026-12-16T20:05:07.403Z"
     }
    ]
   },
@@ -1216,6 +1216,63 @@
      "title": "第１話　絶対転生しない①",
      "url": "https://comic-days.com/episode/2550912964546522818",
      "date": "2024-09-02T15:00:00.000Z",
+     "firstSeen": null
+    }
+   ]
+  },
+  "https://shonenjumpplus.com/rss/series/9253191257982298078": {
+   "name": "少女奴隷商のおっさん",
+   "episodes": [
+    {
+     "guid": "jump_plus:episode:9253191258425836966",
+     "title": "[第4話]少女奴隷商のおっさん",
+     "url": "https://shonenjumpplus.com/episode/9253191258425836966",
+     "date": "2026-12-15T15:00:00.000Z",
+     "firstSeen": null
+    },
+    {
+     "guid": "jump_plus:episode:9253191258174208260",
+     "title": "[第3話]少女奴隷商のおっさん",
+     "url": "https://shonenjumpplus.com/episode/9253191258174208260",
+     "date": "2026-12-08T15:00:00.000Z",
+     "firstSeen": null
+    },
+    {
+     "guid": "jump_plus:episode:9253191258174207427",
+     "title": "[第2話]少女奴隷商のおっさん",
+     "url": "https://shonenjumpplus.com/episode/9253191258174207427",
+     "date": "2026-12-01T15:00:00.000Z",
+     "firstSeen": null
+    },
+    {
+     "guid": "jump_plus:episode:9253191257982514560",
+     "title": "[第1話]少女奴隷商のおっさん",
+     "url": "https://shonenjumpplus.com/episode/9253191257982514560",
+     "date": "2026-11-24T15:00:00.000Z",
+     "firstSeen": null
+    }
+   ]
+  },
+  "https://manga-one.com/manga/28498": {
+   "name": "宵宮凪がマネに夜食を作る理由",
+   "episodes": [
+    {
+     "guid": "363784",
+     "title": "第11話",
+     "url": "https://manga-one.com/manga/28498/chapter/363784",
+     "date": "2026-12-14T15:00:00.000Z",
+     "firstSeen": null
+    }
+   ]
+  },
+  "https://www.sunday-webry.com/rss/series/12207421984629426685": {
+   "name": "法医昆虫学者 赤堀涼子の捜査ノート",
+   "episodes": [
+    {
+     "guid": "sunday_webry:episode:12207421984629626256",
+     "title": "第1話 コラボレーション",
+     "url": "https://www.sunday-webry.com/episode/12207421984629626256",
+     "date": "2026-12-10T15:00:00.000Z",
      "firstSeen": null
     }
    ]
