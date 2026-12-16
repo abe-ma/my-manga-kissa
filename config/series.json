@@ -31,5 +31,6 @@
   { "name": "糸と鎧", "kind": "yanmaga", "feed": "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7" },
   { "name": "絶対死なないステラ姫", "feed": "https://comic-days.com/rss/series/2550912964517490278" },
   {"name": "少女奴隷商のおっさん", "feed": "https://shonenjumpplus.com/rss/series/9253191257982298078"},
-  {"name": "宵宮凪がマネに夜食を作る理由", "kind": "mangaone", "feed": "https://manga-one.com/manga/28498"}
+  {"name": "宵宮凪がマネに夜食を作る理由", "kind": "mangaone", "feed": "https://manga-one.com/manga/28498"},
+  {"name": "法医昆虫学者 赤堀涼子の捜査ノート", "feed": "https://www.sunday-webry.com/rss/series/12207421984629426685"}
 ]
