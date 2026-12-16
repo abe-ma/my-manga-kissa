@@ -4,8 +4,9 @@ import { discover } from "./discover.js";
 import type { ViewData, ViewEpisode, ViewFound } from "./view.js";
 
 // kind 省略時は RSS。"rookie" はジャンプルーキー、"yanmaga" はヤンマガWebの作品ページを読む。
+// "mangaone" はマンガワンの話一覧API(protobuf)を読む。
 // "magapoke-free" はマガポケの作品ページを見て、無料話の更新を知らせる(話ごとの無料判定はできないため)
-type Series = { name: string; feed: string; kind?: "rookie" | "magapoke-free" | "yanmaga" };
+type Series = { name: string; feed: string; kind?: "rookie" | "magapoke-free" | "yanmaga" | "mangaone" };
 // tag は新連載・読切(登録していない作品の通知)のとき。guid はその話のURL
 type Episode = { guid: string; series: string; title: string; url: string; date?: string; tag?: string };
 type State = { feeds: Record<string, string[]>; discovery?: string[] };
@@ -94,6 +95,67 @@ async function fetchYanmaga(s: Series): Promise<Episode[]> {
   return episodes.reverse(); // 古い順なので、新しい順にそろえる
 }
 
+// マンガワンの話一覧API(protobuf)を読む。一覧の各話は 1:id 2:話数 5:日付 16:閲覧条件(ある話は
+// チケット/アイテムが必要) を持つので、16が無い話=誰でも無料で読める話だけを返す
+function pbFields(b: Uint8Array): [number, number | Uint8Array][] {
+  const out: [number, number | Uint8Array][] = [];
+  let i = 0;
+  const varint = () => {
+    let v = 0;
+    for (let sh = 0; ; sh += 7) {
+      const c = b[i++];
+      v += (c & 0x7f) * 2 ** sh;
+      if (c < 128) return v;
+    }
+  };
+  while (i < b.length) {
+    const k = varint();
+    const w = k & 7;
+    if (w === 0) out.push([k >> 3, varint()]);
+    else if (w === 2) {
+      const l = varint();
+      out.push([k >> 3, b.subarray(i, i + l)]);
+      i += l;
+    } else if (w === 5) i += 4;
+    else if (w === 1) i += 8;
+    else throw new Error(`unsupported wire type ${w}`);
+  }
+  return out;
+}
+
+async function fetchMangaone(s: Series): Promise<Episode[]> {
+  const u = new URL(s.feed);
+  const titleId = u.pathname.match(/\/manga\/(\d+)/)?.[1];
+  if (!titleId) throw new Error("title id not found in feed url");
+  const api = new URL("/api/client", u.origin);
+  api.search = `?rq=viewer/chapter_list&title_id=${titleId}&type=chapter&page=1&limit=10&sort_type=desc`;
+  const res = await fetch(api, { headers: UA });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const top = pbFields(new Uint8Array(await res.arrayBuffer()));
+  const list = top.find(([f]) => f === 1)?.[1];
+  if (!(list instanceof Uint8Array)) throw new Error("chapter list not found (API changed?)");
+  const dec = new TextDecoder();
+  const items = pbFields(list).filter(([f]) => f === 1).map(([, v]) => pbFields(v as Uint8Array));
+  if (items.length === 0) throw new Error("no episodes found (API changed?)");
+  const episodes: Episode[] = [];
+  for (const it of items) {
+    const get = (n: number) => it.find(([f]) => f === n)?.[1];
+    const id = get(1);
+    const title = get(2);
+    if (typeof id !== "number" || !(title instanceof Uint8Array) || (get(16) as Uint8Array | undefined)?.length) continue;
+    const d = get(5) instanceof Uint8Array ? dec.decode(get(5) as Uint8Array).match(/(\d{4})\/(\d{2})\/(\d{2})/) : null;
+    episodes.push({
+      guid: String(id),
+      series: s.name,
+      title: dec.decode(title),
+      url: `${u.origin}/manga/${titleId}/chapter/${id}`,
+      date: d ? new Date(`${d[1]}-${d[2]}-${d[3]}T00:00:00+09:00`).toISOString() : undefined,
+    });
+  }
+  console.log(`mangaone ${s.name}: ${items.length} items, ${episodes.length} free`);
+  return episodes; // APIは新しい順
+}
+
 // マガポケは話ごとの無料/有料が公開ページに無いので、「無料話の件数」と「次回無料更新」の表示が
 // 変わったことを、無料話の更新として扱う(どの話かは分からないので、作品ページへのリンクになる)
 async function fetchMagapokeFree(s: Series): Promise<Episode[]> {
@@ -128,7 +190,9 @@ const fetchEpisodes = (s: Series) =>
       ? fetchMagapokeFree(s)
       : s.kind === "yanmaga"
         ? fetchYanmaga(s)
-        : fetchRss(s);
+        : s.kind === "mangaone"
+          ? fetchMangaone(s)
+          : fetchRss(s);
 
 // Markdownのリンク文字列に [ ] があると壊れるので、全角にする
 const mdText = (t: string) => t.replace(/\[/g, "［").replace(/\]/g, "］");
