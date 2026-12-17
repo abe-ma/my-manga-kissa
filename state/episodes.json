@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T20:05:07.403Z",
+ "updatedAt": "2026-12-17T03:38:00.668Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -1031,6 +1031,13 @@
    "name": "ファンタズマ・リリィ",
    "episodes": [
     {
+     "guid": "5578366928875893220",
+     "title": "第 131 話",
+     "url": "https://rookie.shonenjump.com/series/zGZPbQ86a78/TWpXKpZvMeQ",
+     "date": null,
+     "firstSeen": "2026-12-17T03:38:00.668Z"
+    },
+    {
      "guid": "5578366928875627219",
      "title": "第 130 話",
      "url": "https://rookie.shonenjump.com/series/zGZPbQ86a78/TWpXKpZrItM",
@@ -1057,13 +1064,6 @@
      "url": "https://rookie.shonenjump.com/series/zGZPbQ86a78/TWpXKpZeT5A",
      "date": null,
      "firstSeen": "2026-11-25T05:45:31.654Z"
-    },
-    {
-     "guid": "5578366928874612546",
-     "title": "第 126 話",
-     "url": "https://rookie.shonenjump.com/series/zGZPbQ86a78/TWpXKpZbp0I",
-     "date": null,
-     "firstSeen": "2026-11-21T04:23:39.349Z"
     }
    ]
   },
@@ -1279,6 +1279,24 @@
   }
  },
  "found": [
+  {
+   "key": "https://tonarinoyj.jp/episode/12207421984655520969",
+   "kind": "oneshot",
+   "site": "となりのYJ",
+   "series": "お母さんは神様",
+   "title": "お母さんは神様",
+   "url": "https://tonarinoyj.jp/episode/12207421984655520969",
+   "firstSeen": "2026-12-17T03:38:00.668Z"
+  },
+  {
+   "key": "https://tonarinoyj.jp/episode/12207421984625748112",
+   "kind": "oneshot",
+   "site": "となりのYJ",
+   "series": "勇者遺族",
+   "title": "[YJ出張読切] 勇者遺族",
+   "url": "https://tonarinoyj.jp/episode/12207421984625748112",
+   "firstSeen": "2026-12-17T03:38:00.668Z"
+  },
   {
    "key": "https://shonenjumpplus.com/episode/9253191258425836485",
    "kind": "new",
@@ -1530,24 +1548,6 @@
    "title": "[テーマ読切：おねえさん] 陽菜ちゃんとチィ",
    "url": "https://tonarinoyj.jp/episode/12207421984544056532",
    "firstSeen": "2026-11-30T04:38:26.536Z"
-  },
-  {
-   "key": "https://shonenjumpplus.com/episode/9253191258174207278",
-   "kind": "oneshot",
-   "site": "ジャンプ+",
-   "series": "東河／26年9月期JUMP新世界漫画賞／週刊少年ジャンプ",
-   "title": "東河／26年9月期JUMP新世界漫画賞／週刊少年ジャンプ",
-   "url": "https://shonenjumpplus.com/episode/9253191258174207278",
-   "firstSeen": "2026-11-29T18:55:35.249Z"
-  },
-  {
-   "key": "https://shonenjumpplus.com/episode/9253191258174207291",
-   "kind": "oneshot",
-   "site": "ジャンプ+",
-   "series": "ヒーローグラフィック／26年9月期JUMP新世界漫画賞／週刊少年ジャンプ",
-   "title": "ヒーローグラフィック／26年9月期JUMP新世界漫画賞／週刊少年ジャンプ",
-   "url": "https://shonenjumpplus.com/episode/9253191258174207291",
-   "firstSeen": "2026-11-29T18:55:35.249Z"
   }
  ]
 }
