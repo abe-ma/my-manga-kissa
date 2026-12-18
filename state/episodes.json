@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T02:51:09.240Z",
+ "updatedAt": "2026-12-18T16:31:01.384Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -365,6 +365,13 @@
    "name": "つづら先輩は元カノだから",
    "episodes": [
     {
+     "guid": "tonarino_yj:episode:12207421984638295899",
+     "title": "[クリスマスイラスト] つづら先輩は元カノだから",
+     "url": "https://tonarinoyj.jp/episode/12207421984638295899",
+     "date": "2026-12-18T03:00:00.000Z",
+     "firstSeen": "2026-12-18T16:31:01.384Z"
+    },
+    {
      "guid": "tonarino_yj:episode:12207421984610929973",
      "title": "[第17話] つづら先輩は元カノだから",
      "url": "https://tonarinoyj.jp/episode/12207421984610929973",
@@ -391,13 +398,6 @@
      "url": "https://tonarinoyj.jp/episode/12207421984531210833",
      "date": "2026-11-20T03:00:00.000Z",
      "firstSeen": "2026-11-20T04:29:39.042Z"
-    },
-    {
-     "guid": "tonarino_yj:episode:12207421984486492576",
-     "title": "[おまけイラスト4] つづら先輩は元カノだから",
-     "url": "https://tonarinoyj.jp/episode/12207421984486492576",
-     "date": "2026-11-13T03:00:00.000Z",
-     "firstSeen": "2026-11-13T03:43:18.597Z"
     }
    ]
   },
