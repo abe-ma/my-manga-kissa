@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T02:48:17.457Z",
+ "updatedAt": "2026-12-19T15:38:19.501Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -325,18 +325,18 @@
    "name": "無敵のスバル",
    "episodes": [
     {
+     "guid": "jump_plus:episode:9253191258425837592",
+     "title": "[第32話]無敵のスバル",
+     "url": "https://shonenjumpplus.com/episode/9253191258425837592",
+     "date": "2026-12-19T15:00:00.000Z",
+     "firstSeen": "2026-12-19T15:38:19.501Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191258174208874",
      "title": "[第31話]無敵のスバル",
      "url": "https://shonenjumpplus.com/episode/9253191258174208874",
      "date": "2026-12-12T15:00:00.000Z",
      "firstSeen": "2026-12-13T02:25:40.843Z"
-    },
-    {
-     "guid": "jump_plus:episode:9253191258174207965",
-     "title": "[第30話]無敵のスバル",
-     "url": "https://shonenjumpplus.com/episode/9253191258174207965",
-     "date": "2026-12-05T15:00:00.000Z",
-     "firstSeen": "2026-12-05T18:59:11.221Z"
     },
     {
      "guid": "jump_plus:episode:17107419589536396687",
@@ -1280,6 +1280,15 @@
  },
  "found": [
   {
+   "key": "https://shonenjumpplus.com/episode/9253191258425837529",
+   "kind": "oneshot",
+   "site": "ジャンプ+",
+   "series": "時を止めるギャル",
+   "title": "時を止めるギャル",
+   "url": "https://shonenjumpplus.com/episode/9253191258425837529",
+   "firstSeen": "2026-12-19T15:38:19.501Z"
+  },
+  {
    "key": "https://tonarinoyj.jp/episode/12207421984655520969",
    "kind": "oneshot",
    "site": "となりのYJ",
@@ -1539,15 +1548,6 @@
    "title": "[テーマ読切：おねえさん] 家庭教師ならどり～むまで",
    "url": "https://tonarinoyj.jp/episode/12207421984544056538",
    "firstSeen": "2026-12-01T12:27:49.083Z"
-  },
-  {
-   "key": "https://tonarinoyj.jp/episode/12207421984544056532",
-   "kind": "oneshot",
-   "site": "となりのYJ",
-   "series": "陽菜ちゃんとチィ",
-   "title": "[テーマ読切：おねえさん] 陽菜ちゃんとチィ",
-   "url": "https://tonarinoyj.jp/episode/12207421984544056532",
-   "firstSeen": "2026-11-30T04:38:26.536Z"
   }
  ]
 }
