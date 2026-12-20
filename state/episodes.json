@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T02:29:47.146Z",
+ "updatedAt": "2026-12-20T15:53:28.610Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -798,11 +798,11 @@
      "firstSeen": "2026-12-14T02:13:41.619Z"
     },
     {
-     "guid": "sunday_webry:episode:12207421984611090784",
-     "title": "第122話 兄妹仲",
-     "url": "https://www.sunday-webry.com/episode/12207421984611090784",
-     "date": "2026-12-06T15:00:00.000Z",
-     "firstSeen": "2026-12-06T18:56:25.113Z"
+     "guid": "sunday_webry:episode:12207421984669097218",
+     "title": "第123話 時には素直に",
+     "url": "https://www.sunday-webry.com/episode/12207421984669097218",
+     "date": "2026-12-20T15:00:00.000Z",
+     "firstSeen": "2026-12-20T15:53:28.610Z"
     },
     {
      "guid": "sunday_webry:episode:12207421984387325811",
@@ -911,6 +911,13 @@
    "name": "ポッピン・ポッピン・ペナルティ",
    "episodes": [
     {
+     "guid": "comicdays:episode:12207421983858385588",
+     "title": "第１３話　ラブ・アップル",
+     "url": "https://comic-days.com/episode/12207421983858385588",
+     "date": "2026-12-20T03:00:00.000Z",
+     "firstSeen": "2026-12-20T15:53:28.610Z"
+    },
+    {
      "guid": "comicdays:episode:12207421984485182738",
      "title": "第１２.５話　オマケ",
      "url": "https://comic-days.com/episode/12207421984485182738",
@@ -923,13 +930,6 @@
      "url": "https://comic-days.com/episode/12207421983858385584",
      "date": "2026-12-06T03:00:00.000Z",
      "firstSeen": "2026-12-06T04:25:12.388Z"
-    },
-    {
-     "guid": "comicdays:episode:12207421983858385581",
-     "title": "第１１話　所長のとある1日。",
-     "url": "https://comic-days.com/episode/12207421983858385581",
-     "date": "2026-11-22T03:00:00.000Z",
-     "firstSeen": "2026-11-22T03:38:39.477Z"
     },
     {
      "guid": "comicdays:episode:12207421983858385550",
@@ -951,18 +951,18 @@
    "name": "魔力枯れのダークエルフ",
    "episodes": [
     {
-     "guid": "d89b9178641d5acf520854c3bbe67a14",
-     "title": "第１１話　超えるべき壁が見えてる②",
-     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/d89b9178641d5acf520854c3bbe67a14",
-     "date": "2026-11-17T15:00:00.000Z",
-     "firstSeen": "2026-11-17T19:26:55.393Z"
+     "guid": "65974966026f9a08468cfeca57ddad5b",
+     "title": "第１２話　世界でただ一人②",
+     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/65974966026f9a08468cfeca57ddad5b",
+     "date": "2026-12-20T15:00:00.000Z",
+     "firstSeen": "2026-12-20T15:53:28.610Z"
     },
     {
-     "guid": "6a45ce5008df90891077b26b6dc2ad92",
-     "title": "第１１話　超えるべき壁が見えてる①",
-     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/6a45ce5008df90891077b26b6dc2ad92",
-     "date": "2026-11-17T15:00:00.000Z",
-     "firstSeen": "2026-11-17T19:26:55.393Z"
+     "guid": "a789a121b0bc213b5be5deca1bcbee4d",
+     "title": "第１２話　世界でただ一人①",
+     "url": "https://yanmaga.jp/comics/%E9%AD%94%E5%8A%9B%E6%9E%AF%E3%82%8C%E3%81%AE%E3%83%80%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%AB%E3%83%95/a789a121b0bc213b5be5deca1bcbee4d",
+     "date": "2026-12-20T15:00:00.000Z",
+     "firstSeen": "2026-12-20T15:53:28.610Z"
     },
     {
      "guid": "94bfc8ba9f6d5b16c183b806aa588d7e",
@@ -1280,6 +1280,15 @@
  },
  "found": [
   {
+   "key": "https://shonenjumpplus.com/episode/9253191258425837659",
+   "kind": "oneshot",
+   "site": "ジャンプ+",
+   "series": "ひょっとこヒーロー／26年10月期JUMP新世界漫画賞／週刊少年ジャンプ",
+   "title": "ひょっとこヒーロー／26年10月期JUMP新世界漫画賞／週刊少年ジャンプ",
+   "url": "https://shonenjumpplus.com/episode/9253191258425837659",
+   "firstSeen": "2026-12-20T15:53:28.610Z"
+  },
+  {
    "key": "https://shonenjumpplus.com/episode/9253191258425837529",
    "kind": "oneshot",
    "site": "ジャンプ+",
@@ -1539,15 +1548,6 @@
    "title": "ジャックジャンヌ",
    "url": "https://tonarinoyj.jp/episode/12207421984579928188",
    "firstSeen": "2026-12-02T18:41:39.126Z"
-  },
-  {
-   "key": "https://tonarinoyj.jp/episode/12207421984544056538",
-   "kind": "oneshot",
-   "site": "となりのYJ",
-   "series": "家庭教師ならどり～むまで",
-   "title": "[テーマ読切：おねえさん] 家庭教師ならどり～むまで",
-   "url": "https://tonarinoyj.jp/episode/12207421984544056538",
-   "firstSeen": "2026-12-01T12:27:49.083Z"
   }
  ]
 }
