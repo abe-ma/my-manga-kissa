@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T15:53:28.610Z",
+ "updatedAt": "2026-12-21T02:48:22.659Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -791,18 +791,18 @@
    "name": "となりの席のヤツがそういう目で見てくる",
    "episodes": [
     {
-     "guid": "sunday_webry:episode:12207421984643553742",
-     "title": "最新７巻発売記念イラスト！",
-     "url": "https://www.sunday-webry.com/episode/12207421984643553742",
-     "date": "2026-12-13T15:00:00.000Z",
-     "firstSeen": "2026-12-14T02:13:41.619Z"
-    },
-    {
      "guid": "sunday_webry:episode:12207421984669097218",
      "title": "第123話 時には素直に",
      "url": "https://www.sunday-webry.com/episode/12207421984669097218",
      "date": "2026-12-20T15:00:00.000Z",
      "firstSeen": "2026-12-20T15:53:28.610Z"
+    },
+    {
+     "guid": "sunday_webry:episode:12207421984643553742",
+     "title": "最新７巻発売記念イラスト！",
+     "url": "https://www.sunday-webry.com/episode/12207421984643553742",
+     "date": "2026-12-13T15:00:00.000Z",
+     "firstSeen": "2026-12-14T02:13:41.619Z"
     },
     {
      "guid": "sunday_webry:episode:12207421984387325811",
