@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T03:44:17.250Z",
+ "updatedAt": "2026-12-23T17:38:45.883Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -605,11 +605,11 @@
    "name": "魔王の娘は生き汚い",
    "episodes": [
     {
-     "guid": "sunday_webry:episode:12207421984565790272",
-     "title": "第8話 VS.弟 前編",
-     "url": "https://www.sunday-webry.com/episode/12207421984565790272",
-     "date": "2026-11-24T15:00:00.000Z",
-     "firstSeen": "2026-11-24T20:54:40.139Z"
+     "guid": "sunday_webry:episode:12207421984694578432",
+     "title": "第9話 VS.弟 後編",
+     "url": "https://www.sunday-webry.com/episode/12207421984694578432",
+     "date": "2026-12-23T15:00:00.000Z",
+     "firstSeen": "2026-12-23T17:38:45.883Z"
     },
     {
      "guid": "sunday_webry:episode:12207421984349490995",
@@ -1005,24 +1005,24 @@
      "firstSeen": "2026-12-03T22:25:06.588Z"
     },
     {
+     "guid": "4267d8b98e227f236846f142200395da",
+     "title": "第５話",
+     "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B/4267d8b98e227f236846f142200395da",
+     "date": "2022-03-03T15:00:00.000Z",
+     "firstSeen": "2026-12-23T17:38:45.883Z"
+    },
+    {
+     "guid": "66bb5c9a5fcf7d6724d0a55dd64e3ac1",
+     "title": "第４話",
+     "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B/66bb5c9a5fcf7d6724d0a55dd64e3ac1",
+     "date": "2022-02-24T15:00:00.000Z",
+     "firstSeen": "2026-12-23T17:38:45.883Z"
+    },
+    {
      "guid": "17ed838328d9ff4f6e0c5399547b23dd",
      "title": "第３話",
      "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B/17ed838328d9ff4f6e0c5399547b23dd",
      "date": "2022-02-17T15:00:00.000Z",
-     "firstSeen": null
-    },
-    {
-     "guid": "2126db9af0e18db2d5e56ea13b20419b",
-     "title": "第２話",
-     "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B/2126db9af0e18db2d5e56ea13b20419b",
-     "date": "2022-02-10T15:00:00.000Z",
-     "firstSeen": null
-    },
-    {
-     "guid": "63993cffb920177bead3e9df81a55996",
-     "title": "第１話",
-     "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B/63993cffb920177bead3e9df81a55996",
-     "date": "2022-02-10T15:00:00.000Z",
      "firstSeen": null
     }
    ]
