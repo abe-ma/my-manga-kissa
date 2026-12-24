@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T03:48:22.338Z",
+ "updatedAt": "2026-12-24T17:28:42.479Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -85,6 +85,13 @@
    "name": "世界を繋ぎ尽くすインターネット巫女",
    "episodes": [
     {
+     "guid": "jump_plus:episode:9253191258425838561",
+     "title": "[24話]世界を繋ぎ尽くすインターネット巫女",
+     "url": "https://shonenjumpplus.com/episode/9253191258425838561",
+     "date": "2026-12-24T15:00:00.000Z",
+     "firstSeen": "2026-12-24T17:28:42.479Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191258425837291",
      "title": "[23話]世界を繋ぎ尽くすインターネット巫女",
      "url": "https://shonenjumpplus.com/episode/9253191258425837291",
@@ -111,13 +118,6 @@
      "url": "https://shonenjumpplus.com/episode/9253191257982514161",
      "date": "2026-11-19T15:00:00.000Z",
      "firstSeen": "2026-11-19T19:12:49.383Z"
-    },
-    {
-     "guid": "jump_plus:episode:9253191257737710883",
-     "title": "[20話]世界を繋ぎ尽くすインターネット巫女",
-     "url": "https://shonenjumpplus.com/episode/9253191257737710883",
-     "date": "2026-11-12T15:00:00.000Z",
-     "firstSeen": "2026-11-12T18:37:54.491Z"
     }
    ]
   },
@@ -711,11 +711,11 @@
    "name": "神引きのモナーク",
    "episodes": [
     {
-     "guid": "sunday_webry:episode:12207421984606181921",
-     "title": "第28話 過去との境目",
-     "url": "https://www.sunday-webry.com/episode/12207421984606181921",
-     "date": "2026-12-03T15:00:00.000Z",
-     "firstSeen": "2026-12-03T22:25:06.588Z"
+     "guid": "sunday_webry:episode:12207421984693190368",
+     "title": "第29話 ヴィッキーの過去1",
+     "url": "https://www.sunday-webry.com/episode/12207421984693190368",
+     "date": "2026-12-24T15:00:00.000Z",
+     "firstSeen": "2026-12-24T17:28:42.479Z"
     },
     {
      "guid": "sunday_webry:episode:12207421983832812685",
@@ -1287,6 +1287,15 @@
  },
  "found": [
   {
+   "key": "https://shonenjumpplus.com/episode/14369603304975376063",
+   "kind": "new",
+   "site": "ジャンプ+",
+   "series": "小栗忠順／試し読み",
+   "title": "[第1話]小栗忠順／試し読み",
+   "url": "https://shonenjumpplus.com/episode/14369603304975376063",
+   "firstSeen": "2026-12-24T17:28:42.479Z"
+  },
+  {
    "key": "https://tonarinoyj.jp/episode/12207421984670428512",
    "kind": "oneshot",
    "site": "となりのYJ",
@@ -1545,15 +1554,6 @@
    "series": "じっかじや",
    "title": "じっかじや",
    "url": "https://tonarinoyj.jp/episode/12207421984566908209",
-   "firstSeen": "2026-12-03T22:25:06.588Z"
-  },
-  {
-   "key": "https://tonarinoyj.jp/episode/12207421984599003841",
-   "kind": "new",
-   "site": "となりのYJ",
-   "series": "ラジオ・パンデミック",
-   "title": "[第1話] ラジオ・パンデミック",
-   "url": "https://tonarinoyj.jp/episode/12207421984599003841",
    "firstSeen": "2026-12-03T22:25:06.588Z"
   }
  ]
