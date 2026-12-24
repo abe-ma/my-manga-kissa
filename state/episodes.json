@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T17:38:45.883Z",
+ "updatedAt": "2026-12-24T03:48:22.338Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -1287,6 +1287,15 @@
  },
  "found": [
   {
+   "key": "https://tonarinoyj.jp/episode/12207421984670428512",
+   "kind": "oneshot",
+   "site": "となりのYJ",
+   "series": "鬼の居る間にじゃりん子",
+   "title": "鬼の居る間にじゃりん子",
+   "url": "https://tonarinoyj.jp/episode/12207421984670428512",
+   "firstSeen": "2026-12-24T03:48:22.338Z"
+  },
+  {
    "key": "https://www.sunday-webry.com/episode/12207421984685718357",
    "kind": "new",
    "site": "サンデーうぇぶり",
@@ -1546,15 +1555,6 @@
    "title": "[第1話] ラジオ・パンデミック",
    "url": "https://tonarinoyj.jp/episode/12207421984599003841",
    "firstSeen": "2026-12-03T22:25:06.588Z"
-  },
-  {
-   "key": "https://shonenjumpplus.com/episode/9253191258174207576",
-   "kind": "oneshot",
-   "site": "ジャンプ+",
-   "series": "往生際",
-   "title": "往生際",
-   "url": "https://shonenjumpplus.com/episode/9253191258174207576",
-   "firstSeen": "2026-12-02T18:41:39.126Z"
   }
  ]
 }
