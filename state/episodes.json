@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T03:31:57.877Z",
+ "updatedAt": "2026-12-25T17:25:13.466Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -245,6 +245,13 @@
    "name": "SATANICA",
    "episodes": [
     {
+     "guid": "jump_plus:episode:9253191258425838719",
+     "title": "[19話]SATANICA",
+     "url": "https://shonenjumpplus.com/episode/9253191258425838719",
+     "date": "2026-12-25T15:00:00.000Z",
+     "firstSeen": "2026-12-25T17:25:13.466Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191258174208820",
      "title": "[18.5話]SATANICA",
      "url": "https://shonenjumpplus.com/episode/9253191258174208820",
@@ -271,13 +278,6 @@
      "url": "https://shonenjumpplus.com/episode/9253191257538010503",
      "date": "2026-10-30T15:00:00.000Z",
      "firstSeen": "2026-10-30T16:50:34.118Z"
-    },
-    {
-     "guid": "jump_plus:episode:9253191257227141174",
-     "title": "[15話]SATANICA",
-     "url": "https://shonenjumpplus.com/episode/9253191257227141174",
-     "date": "2026-10-16T15:00:00.000Z",
-     "firstSeen": null
     }
    ]
   },
@@ -878,11 +878,11 @@
      "firstSeen": "2026-12-12T03:48:43.712Z"
     },
     {
-     "guid": "sunday_webry:episode:12207421984576754283",
-     "title": "第15話 魔王さま、尋問中！",
-     "url": "https://www.sunday-webry.com/episode/12207421984576754283",
-     "date": "2026-11-27T15:00:00.000Z",
-     "firstSeen": "2026-11-27T19:41:55.585Z"
+     "guid": "sunday_webry:episode:12207421984698142396",
+     "title": "第16話 お悩み相談、ふたりの事情！",
+     "url": "https://www.sunday-webry.com/episode/12207421984698142396",
+     "date": "2026-12-25T15:00:00.000Z",
+     "firstSeen": "2026-12-25T17:25:13.466Z"
     },
     {
      "guid": "sunday_webry:episode:12207421984355367906",
@@ -998,13 +998,6 @@
      "firstSeen": "2026-12-18T02:51:09.240Z"
     },
     {
-     "guid": "95ba00908f3ba615451205166bf44598",
-     "title": "第１８６話",
-     "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B/95ba00908f3ba615451205166bf44598",
-     "date": "2026-11-15T15:00:00.000Z",
-     "firstSeen": "2026-12-03T22:25:06.588Z"
-    },
-    {
      "guid": "4267d8b98e227f236846f142200395da",
      "title": "第５話",
      "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B/4267d8b98e227f236846f142200395da",
@@ -1023,6 +1016,13 @@
      "title": "第３話",
      "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B/17ed838328d9ff4f6e0c5399547b23dd",
      "date": "2022-02-17T15:00:00.000Z",
+     "firstSeen": null
+    },
+    {
+     "guid": "2126db9af0e18db2d5e56ea13b20419b",
+     "title": "第２話",
+     "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B/2126db9af0e18db2d5e56ea13b20419b",
+     "date": "2022-02-10T15:00:00.000Z",
      "firstSeen": null
     }
    ]
@@ -1071,6 +1071,13 @@
    "name": "羽鳥と古田の非日常茶飯事",
    "episodes": [
     {
+     "guid": "jump_plus:episode:9253191258425838688",
+     "title": "[第27話]羽鳥と古田の非日常茶飯事",
+     "url": "https://shonenjumpplus.com/episode/9253191258425838688",
+     "date": "2026-12-25T15:00:00.000Z",
+     "firstSeen": "2026-12-25T17:25:13.466Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191258174208783",
      "title": "[第26話]羽鳥と古田の非日常茶飯事",
      "url": "https://shonenjumpplus.com/episode/9253191258174208783",
@@ -1096,13 +1103,6 @@
      "title": "[第3話]羽鳥と古田の非日常茶飯事",
      "url": "https://shonenjumpplus.com/episode/17107094912913096874",
      "date": "2025-12-26T15:00:00.000Z",
-     "firstSeen": null
-    },
-    {
-     "guid": "jump_plus:episode:17107094912913092838",
-     "title": "[第2話]羽鳥と古田の非日常茶飯事",
-     "url": "https://shonenjumpplus.com/episode/17107094912913092838",
-     "date": "2025-12-19T15:00:00.000Z",
      "firstSeen": null
     }
    ]
@@ -1265,7 +1265,7 @@
    "episodes": [
     {
      "guid": "364102",
-     "title": "第12話",
+     "title": "第12夜",
      "url": "https://manga-one.com/manga/28498/chapter/364102",
      "date": "2026-12-21T15:00:00.000Z",
      "firstSeen": "2026-12-21T19:58:40.235Z"
