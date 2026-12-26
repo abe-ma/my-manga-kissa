@@ -1,9 +1,16 @@
 {
- "updatedAt": "2026-12-26T03:30:17.336Z",
+ "updatedAt": "2026-12-26T16:41:43.151Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
    "episodes": [
+    {
+     "guid": "jump_plus:episode:9253191258425838775",
+     "title": "[78話]英雄機関",
+     "url": "https://shonenjumpplus.com/episode/9253191258425838775",
+     "date": "2026-12-26T15:00:00.000Z",
+     "firstSeen": "2026-12-26T16:41:43.151Z"
+    },
     {
      "guid": "jump_plus:episode:9253191258174208855",
      "title": "[77話]英雄機関",
@@ -17,13 +24,6 @@
      "url": "https://shonenjumpplus.com/episode/9253191257982514999",
      "date": "2026-11-28T15:00:00.000Z",
      "firstSeen": "2026-11-28T18:33:13.513Z"
-    },
-    {
-     "guid": "jump_plus:episode:9253191257737711439",
-     "title": "[75話]英雄機関",
-     "url": "https://shonenjumpplus.com/episode/9253191257737711439",
-     "date": "2026-11-14T15:00:00.000Z",
-     "firstSeen": "2026-11-14T16:46:05.989Z"
     },
     {
      "guid": "jump_plus:episode:17106567263566705504",
@@ -325,18 +325,18 @@
    "name": "無敵のスバル",
    "episodes": [
     {
+     "guid": "jump_plus:episode:9253191258425838795",
+     "title": "[第33話]無敵のスバル",
+     "url": "https://shonenjumpplus.com/episode/9253191258425838795",
+     "date": "2026-12-26T15:00:00.000Z",
+     "firstSeen": "2026-12-26T16:41:43.151Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191258425837592",
      "title": "[第32話]無敵のスバル",
      "url": "https://shonenjumpplus.com/episode/9253191258425837592",
      "date": "2026-12-19T15:00:00.000Z",
      "firstSeen": "2026-12-19T15:38:19.501Z"
-    },
-    {
-     "guid": "jump_plus:episode:9253191258174208874",
-     "title": "[第31話]無敵のスバル",
-     "url": "https://shonenjumpplus.com/episode/9253191258174208874",
-     "date": "2026-12-12T15:00:00.000Z",
-     "firstSeen": "2026-12-13T02:25:40.843Z"
     },
     {
      "guid": "jump_plus:episode:17107419589536396687",
