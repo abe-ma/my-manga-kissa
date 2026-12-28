@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T17:08:44.567Z",
+ "updatedAt": "2026-12-28T03:31:44.419Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -1031,6 +1031,13 @@
    "name": "ファンタズマ・リリィ",
    "episodes": [
     {
+     "guid": "5578366928876430736",
+     "title": "第 133 話",
+     "url": "https://rookie.shonenjump.com/series/zGZPbQ86a78/TWpXKpZ3ZZA",
+     "date": null,
+     "firstSeen": "2026-12-28T03:31:44.419Z"
+    },
+    {
      "guid": "5578366928876146329",
      "title": "第 132 話",
      "url": "https://rookie.shonenjump.com/series/zGZPbQ86a78/TWpXKpZzDpk",
@@ -1057,13 +1064,6 @@
      "url": "https://rookie.shonenjump.com/series/zGZPbQ86a78/TWpXKpZn-g4",
      "date": null,
      "firstSeen": "2026-12-08T22:07:31.950Z"
-    },
-    {
-     "guid": "5578366928875125030",
-     "title": "第 128 話",
-     "url": "https://rookie.shonenjump.com/series/zGZPbQ86a78/TWpXKpZjeSY",
-     "date": null,
-     "firstSeen": "2026-12-02T18:41:39.126Z"
     }
    ]
   },
