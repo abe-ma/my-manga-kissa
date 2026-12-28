@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T03:31:44.419Z",
+ "updatedAt": "2026-12-28T21:13:20.780Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -165,6 +165,13 @@
    "name": "MAD",
    "episodes": [
     {
+     "guid": "jump_plus:episode:14369603304938009584",
+     "title": "[番外編8]MAD",
+     "url": "https://shonenjumpplus.com/episode/14369603304938009584",
+     "date": "2026-12-28T15:00:00.000Z",
+     "firstSeen": "2026-12-28T21:13:20.780Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191258425836685",
      "title": "[60話]MAD",
      "url": "https://shonenjumpplus.com/episode/9253191258425836685",
@@ -190,13 +197,6 @@
      "title": "[番外編6]MAD",
      "url": "https://shonenjumpplus.com/episode/9253191256195089618",
      "date": "2026-08-24T15:00:00.000Z",
-     "firstSeen": null
-    },
-    {
-     "guid": "jump_plus:episode:17107419589696005052",
-     "title": "[番外編5]MAD",
-     "url": "https://shonenjumpplus.com/episode/17107419589696005052",
-     "date": "2026-05-04T15:00:00.000Z",
      "firstSeen": null
     }
    ]
@@ -644,6 +644,13 @@
   "https://www.sunday-webry.com/rss/series/12207421984250781084": {
    "name": "吉田だより",
    "episodes": [
+    {
+     "guid": "sunday_webry:episode:12207421984698300441",
+     "title": "おまけの吉田",
+     "url": "https://www.sunday-webry.com/episode/12207421984698300441",
+     "date": "2026-12-28T15:00:00.000Z",
+     "firstSeen": "2026-12-28T21:13:20.780Z"
+    },
     {
      "guid": "sunday_webry:episode:12207421984655528283",
      "title": "第8話 吉田東京に立つ",
@@ -1151,6 +1158,13 @@
    "name": "糸と鎧",
    "episodes": [
     {
+     "guid": "ccc7be8f7fca8a04145b2d6d2dda7121",
+     "title": "第１４話　漂流",
+     "url": "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7/ccc7be8f7fca8a04145b2d6d2dda7121",
+     "date": "2026-12-28T15:00:00.000Z",
+     "firstSeen": "2026-12-28T21:13:20.780Z"
+    },
+    {
      "guid": "3f834f0b3401cf4f150a4ca4e1fb8416",
      "title": "第１３話　進もう",
      "url": "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7/3f834f0b3401cf4f150a4ca4e1fb8416",
@@ -1168,13 +1182,6 @@
      "guid": "7f6c080d74e9aa57ee186538d4b87eef",
      "title": "単行本宣伝話",
      "url": "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7/7f6c080d74e9aa57ee186538d4b87eef",
-     "date": "2026-12-07T15:00:00.000Z",
-     "firstSeen": "2026-12-08T00:06:01.111Z"
-    },
-    {
-     "guid": "4e98d9605285b4ef7651526af302c83e",
-     "title": "第１１話　ダンの決意",
-     "url": "https://yanmaga.jp/comics/%E7%B3%B8%E3%81%A8%E9%8E%A7/4e98d9605285b4ef7651526af302c83e",
      "date": "2026-12-07T15:00:00.000Z",
      "firstSeen": "2026-12-08T00:06:01.111Z"
     },
@@ -1286,6 +1293,15 @@
   }
  },
  "found": [
+  {
+   "key": "https://shonenjumpplus.com/episode/14369603305188105829",
+   "kind": "oneshot",
+   "site": "ジャンプ+",
+   "series": "縁起/2026年11月期ブロンズルーキー賞",
+   "title": "縁起/2026年11月期ブロンズルーキー賞",
+   "url": "https://shonenjumpplus.com/episode/14369603305188105829",
+   "firstSeen": "2026-12-28T21:13:20.780Z"
+  },
   {
    "key": "https://shonenjumpplus.com/episode/14369603304975376063",
    "kind": "new",
@@ -1545,15 +1561,6 @@
    "series": "アネとカメ",
    "title": "アネとカメ",
    "url": "https://tonarinoyj.jp/episode/12207421984582856153",
-   "firstSeen": "2026-12-03T22:25:06.588Z"
-  },
-  {
-   "key": "https://tonarinoyj.jp/episode/12207421984566908209",
-   "kind": "oneshot",
-   "site": "となりのYJ",
-   "series": "じっかじや",
-   "title": "じっかじや",
-   "url": "https://tonarinoyj.jp/episode/12207421984566908209",
    "firstSeen": "2026-12-03T22:25:06.588Z"
   }
  ]
