@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T05:02:01.244Z",
+ "updatedAt": "2026-12-29T18:21:13.115Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -565,6 +565,13 @@
    "name": "ロードマギアの弟子",
    "episodes": [
     {
+     "guid": "sunday_webry:episode:12207421984702714834",
+     "title": "おまけ",
+     "url": "https://www.sunday-webry.com/episode/12207421984702714834",
+     "date": "2026-12-29T15:00:00.000Z",
+     "firstSeen": "2026-12-29T18:21:13.115Z"
+    },
+    {
      "guid": "sunday_webry:episode:12207421984690114277",
      "title": "第86話 王都の戦い6",
      "url": "https://www.sunday-webry.com/episode/12207421984690114277",
@@ -591,13 +598,6 @@
      "url": "https://www.sunday-webry.com/episode/12207421984467508049",
      "date": "2026-11-03T15:00:00.000Z",
      "firstSeen": "2026-11-03T18:07:09.108Z"
-    },
-    {
-     "guid": "sunday_webry:episode:12207421984373282709",
-     "title": "おまけ",
-     "url": "https://www.sunday-webry.com/episode/12207421984373282709",
-     "date": "2026-10-13T15:00:00.000Z",
-     "firstSeen": null
     }
    ]
   },
@@ -758,6 +758,13 @@
    "name": "お嬢様系底辺ダンジョン配信者、迷惑系をボコったらバズって伝説になってますわ！？",
    "episodes": [
     {
+     "guid": "sunday_webry:episode:12207421984685737855",
+     "title": "掲示板回その12",
+     "url": "https://www.sunday-webry.com/episode/12207421984685737855",
+     "date": "2026-12-29T15:00:00.000Z",
+     "firstSeen": "2026-12-29T18:21:13.115Z"
+    },
+    {
      "guid": "sunday_webry:episode:12207421984685737848",
      "title": "掲示板回その11",
      "url": "https://www.sunday-webry.com/episode/12207421984685737848",
@@ -783,13 +790,6 @@
      "title": "単行本メイキング",
      "url": "https://www.sunday-webry.com/episode/12207421984387337186",
      "date": "2026-10-18T15:00:00.000Z",
-     "firstSeen": null
-    },
-    {
-     "guid": "sunday_webry:episode:12207421983962787628",
-     "title": "単行本メイキング",
-     "url": "https://www.sunday-webry.com/episode/12207421983962787628",
-     "date": "2026-07-14T15:00:00.000Z",
      "firstSeen": null
     }
    ]
@@ -1118,6 +1118,13 @@
    "name": "エヴァンジェリンは靴を履く",
    "episodes": [
     {
+     "guid": "jump_plus:episode:14369603304938009871",
+     "title": "[15話]エヴァンジェリンは靴を履く",
+     "url": "https://shonenjumpplus.com/episode/14369603304938009871",
+     "date": "2026-12-29T15:00:00.000Z",
+     "firstSeen": "2026-12-29T18:21:13.115Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191258425838179",
      "title": "[イラスト回]エヴァンジェリンは靴を履く",
      "url": "https://shonenjumpplus.com/episode/9253191258425838179",
@@ -1144,13 +1151,6 @@
      "url": "https://shonenjumpplus.com/episode/9253191258174207507",
      "date": "2026-12-01T15:00:00.000Z",
      "firstSeen": "2026-12-02T18:41:39.126Z"
-    },
-    {
-     "guid": "jump_plus:episode:9253191257982514598",
-     "title": "[11話]エヴァンジェリンは靴を履く",
-     "url": "https://shonenjumpplus.com/episode/9253191257982514598",
-     "date": "2026-11-24T15:00:00.000Z",
-     "firstSeen": "2026-11-24T20:54:40.139Z"
     }
    ]
   },
@@ -1231,6 +1231,13 @@
    "name": "少女奴隷商のおっさん",
    "episodes": [
     {
+     "guid": "jump_plus:episode:14369603304938009910",
+     "title": "[第6話]少女奴隷商のおっさん",
+     "url": "https://shonenjumpplus.com/episode/14369603304938009910",
+     "date": "2026-12-29T15:00:00.000Z",
+     "firstSeen": "2026-12-29T18:21:13.115Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191258425838204",
      "title": "[第5話]少女奴隷商のおっさん",
      "url": "https://shonenjumpplus.com/episode/9253191258425838204",
@@ -1256,13 +1263,6 @@
      "title": "[第2話]少女奴隷商のおっさん",
      "url": "https://shonenjumpplus.com/episode/9253191258174207427",
      "date": "2026-12-01T15:00:00.000Z",
-     "firstSeen": null
-    },
-    {
-     "guid": "jump_plus:episode:9253191257982514560",
-     "title": "[第1話]少女奴隷商のおっさん",
-     "url": "https://shonenjumpplus.com/episode/9253191257982514560",
-     "date": "2026-11-24T15:00:00.000Z",
      "firstSeen": null
     }
    ]
@@ -1293,6 +1293,24 @@
   }
  },
  "found": [
+  {
+   "key": "https://shonenjumpplus.com/episode/14369603305188105906",
+   "kind": "oneshot",
+   "site": "ジャンプ+",
+   "series": "まがいもの/2026年11月期ブロンズルーキー賞",
+   "title": "まがいもの/2026年11月期ブロンズルーキー賞",
+   "url": "https://shonenjumpplus.com/episode/14369603305188105906",
+   "firstSeen": "2026-12-29T18:21:13.115Z"
+  },
+  {
+   "key": "https://www.sunday-webry.com/episode/12207421984672644529",
+   "kind": "oneshot",
+   "site": "サンデーうぇぶり",
+   "series": "ペーロンの覇者",
+   "title": "ペーロンの覇者",
+   "url": "https://www.sunday-webry.com/episode/12207421984672644529",
+   "firstSeen": "2026-12-29T18:21:13.115Z"
+  },
   {
    "key": "https://shonenjumpplus.com/episode/14369603305188105829",
    "kind": "oneshot",
@@ -1544,24 +1562,6 @@
    "title": "竜と天魔",
    "url": "https://tonarinoyj.jp/episode/12207421984576263558",
    "firstSeen": "2026-12-04T11:44:51.421Z"
-  },
-  {
-   "key": "https://shonenjumpplus.com/episode/9253191258174207668",
-   "kind": "oneshot",
-   "site": "ジャンプ+",
-   "series": "ベリベリビビリバッドパーリーウェイナイト",
-   "title": "ベリベリビビリバッドパーリーウェイナイト",
-   "url": "https://shonenjumpplus.com/episode/9253191258174207668",
-   "firstSeen": "2026-12-03T22:25:06.588Z"
-  },
-  {
-   "key": "https://tonarinoyj.jp/episode/12207421984582856153",
-   "kind": "oneshot",
-   "site": "となりのYJ",
-   "series": "アネとカメ",
-   "title": "アネとカメ",
-   "url": "https://tonarinoyj.jp/episode/12207421984582856153",
-   "firstSeen": "2026-12-03T22:25:06.588Z"
   }
  ]
 }
