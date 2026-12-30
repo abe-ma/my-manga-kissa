@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T03:51:08.049Z",
+ "updatedAt": "2026-12-30T18:09:16.110Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -45,6 +45,13 @@
    "name": "神ヨムふたり",
    "episodes": [
     {
+     "guid": "jump_plus:episode:14369603304938010080",
+     "title": "[第26話]神ヨムふたり",
+     "url": "https://shonenjumpplus.com/episode/14369603304938010080",
+     "date": "2026-12-30T15:00:00.000Z",
+     "firstSeen": "2026-12-30T18:09:16.110Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191258425837097",
      "title": "[第25話]神ヨムふたり",
      "url": "https://shonenjumpplus.com/episode/9253191258425837097",
@@ -57,13 +64,6 @@
      "url": "https://shonenjumpplus.com/episode/9253191258174208561",
      "date": "2026-12-09T15:00:00.000Z",
      "firstSeen": "2026-12-10T01:09:40.569Z"
-    },
-    {
-     "guid": "jump_plus:episode:9253191257982514716",
-     "title": "[第23話]神ヨムふたり",
-     "url": "https://shonenjumpplus.com/episode/9253191257982514716",
-     "date": "2026-11-25T15:00:00.000Z",
-     "firstSeen": "2026-11-25T20:15:34.165Z"
     },
     {
      "guid": "jump_plus:episode:9253191257382361344",
@@ -1005,20 +1005,6 @@
      "firstSeen": "2026-12-18T02:51:09.240Z"
     },
     {
-     "guid": "4267d8b98e227f236846f142200395da",
-     "title": "第５話",
-     "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B/4267d8b98e227f236846f142200395da",
-     "date": "2022-03-03T15:00:00.000Z",
-     "firstSeen": "2026-12-23T17:38:45.883Z"
-    },
-    {
-     "guid": "66bb5c9a5fcf7d6724d0a55dd64e3ac1",
-     "title": "第４話",
-     "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B/66bb5c9a5fcf7d6724d0a55dd64e3ac1",
-     "date": "2022-02-24T15:00:00.000Z",
-     "firstSeen": "2026-12-23T17:38:45.883Z"
-    },
-    {
      "guid": "17ed838328d9ff4f6e0c5399547b23dd",
      "title": "第３話",
      "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B/17ed838328d9ff4f6e0c5399547b23dd",
@@ -1029,6 +1015,13 @@
      "guid": "2126db9af0e18db2d5e56ea13b20419b",
      "title": "第２話",
      "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B/2126db9af0e18db2d5e56ea13b20419b",
+     "date": "2022-02-10T15:00:00.000Z",
+     "firstSeen": null
+    },
+    {
+     "guid": "63993cffb920177bead3e9df81a55996",
+     "title": "第１話",
+     "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B/63993cffb920177bead3e9df81a55996",
      "date": "2022-02-10T15:00:00.000Z",
      "firstSeen": null
     }
@@ -1294,6 +1287,15 @@
  },
  "found": [
   {
+   "key": "https://www.sunday-webry.com/episode/12207421984672645393",
+   "kind": "oneshot",
+   "site": "サンデーうぇぶり",
+   "series": "REQUIEM ROAD",
+   "title": "REQUIEM ROAD",
+   "url": "https://www.sunday-webry.com/episode/12207421984672645393",
+   "firstSeen": "2026-12-30T18:09:16.110Z"
+  },
+  {
    "key": "https://shonenjumpplus.com/episode/14369603305188105906",
    "kind": "oneshot",
    "site": "ジャンプ+",
@@ -1553,15 +1555,6 @@
    "title": "竜と天魔",
    "url": "https://tonarinoyj.jp/episode/12207421984576263567",
    "firstSeen": "2026-12-05T04:50:04.304Z"
-  },
-  {
-   "key": "https://tonarinoyj.jp/episode/12207421984576263558",
-   "kind": "oneshot",
-   "site": "となりのYJ",
-   "series": "竜と天魔",
-   "title": "竜と天魔",
-   "url": "https://tonarinoyj.jp/episode/12207421984576263558",
-   "firstSeen": "2026-12-04T11:44:51.421Z"
   }
  ]
 }
