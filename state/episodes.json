@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T03:58:10.641Z",
+ "updatedAt": "2026-12-31T18:17:34.211Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -85,6 +85,13 @@
    "name": "世界を繋ぎ尽くすインターネット巫女",
    "episodes": [
     {
+     "guid": "jump_plus:episode:14369603304938010468",
+     "title": "[イラスト2]世界を繋ぎ尽くすインターネット巫女",
+     "url": "https://shonenjumpplus.com/episode/14369603304938010468",
+     "date": "2026-12-31T15:00:00.000Z",
+     "firstSeen": "2026-12-31T18:17:34.211Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191258425838561",
      "title": "[24話]世界を繋ぎ尽くすインターネット巫女",
      "url": "https://shonenjumpplus.com/episode/9253191258425838561",
@@ -111,13 +118,6 @@
      "url": "https://shonenjumpplus.com/episode/9253191257982514856",
      "date": "2026-11-26T15:00:00.000Z",
      "firstSeen": "2026-11-26T19:53:36.029Z"
-    },
-    {
-     "guid": "jump_plus:episode:9253191257982514161",
-     "title": "[21話]世界を繋ぎ尽くすインターネット巫女",
-     "url": "https://shonenjumpplus.com/episode/9253191257982514161",
-     "date": "2026-11-19T15:00:00.000Z",
-     "firstSeen": "2026-11-19T19:12:49.383Z"
     }
    ]
   },
@@ -998,6 +998,20 @@
    "name": "大ハズレだと追放された転生重騎士はゲーム知識で無双する",
    "episodes": [
     {
+     "guid": "8ebc5c376c6ef4a31aebb8787656fbcb",
+     "title": "単行本宣伝話",
+     "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B/8ebc5c376c6ef4a31aebb8787656fbcb",
+     "date": "2026-12-31T15:00:00.000Z",
+     "firstSeen": "2026-12-31T18:17:34.211Z"
+    },
+    {
+     "guid": "27014414659f122d7843ceec812fe8f9",
+     "title": "第１８８話",
+     "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B/27014414659f122d7843ceec812fe8f9",
+     "date": "2026-11-29T15:00:00.000Z",
+     "firstSeen": "2026-12-31T18:17:34.211Z"
+    },
+    {
      "guid": "31db76f92d8b54396d8805b45797d0d2",
      "title": "第１８７話",
      "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B/31db76f92d8b54396d8805b45797d0d2",
@@ -1015,13 +1029,6 @@
      "guid": "2126db9af0e18db2d5e56ea13b20419b",
      "title": "第２話",
      "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B/2126db9af0e18db2d5e56ea13b20419b",
-     "date": "2022-02-10T15:00:00.000Z",
-     "firstSeen": null
-    },
-    {
-     "guid": "63993cffb920177bead3e9df81a55996",
-     "title": "第１話",
-     "url": "https://yanmaga.jp/comics/%E5%A4%A7%E3%83%8F%E3%82%BA%E3%83%AC%E3%81%A0%E3%81%A8%E8%BF%BD%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E8%BB%A2%E7%94%9F%E9%87%8D%E9%A8%8E%E5%A3%AB%E3%81%AF%E3%82%B2%E3%83%BC%E3%83%A0%E7%9F%A5%E8%AD%98%E3%81%A7%E7%84%A1%E5%8F%8C%E3%81%99%E3%82%8B/63993cffb920177bead3e9df81a55996",
      "date": "2022-02-10T15:00:00.000Z",
      "firstSeen": null
     }
@@ -1287,6 +1294,15 @@
  },
  "found": [
   {
+   "key": "https://shonenjumpplus.com/episode/14369603304938010224",
+   "kind": "oneshot",
+   "site": "ジャンプ+",
+   "series": "部活ごとき",
+   "title": "部活ごとき",
+   "url": "https://shonenjumpplus.com/episode/14369603304938010224",
+   "firstSeen": "2026-12-31T18:17:34.211Z"
+  },
+  {
    "key": "https://www.sunday-webry.com/episode/12207421984672645393",
    "kind": "oneshot",
    "site": "サンデーうぇぶり",
@@ -1546,15 +1562,6 @@
    "title": "餓車",
    "url": "https://shonenjumpplus.com/episode/9253191258174207924",
    "firstSeen": "2026-12-05T18:59:11.221Z"
-  },
-  {
-   "key": "https://tonarinoyj.jp/episode/12207421984576263567",
-   "kind": "oneshot",
-   "site": "となりのYJ",
-   "series": "竜と天魔",
-   "title": "竜と天魔",
-   "url": "https://tonarinoyj.jp/episode/12207421984576263567",
-   "firstSeen": "2026-12-05T04:50:04.304Z"
   }
  ]
 }
