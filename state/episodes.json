@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T18:17:34.211Z",
+ "updatedAt": "2027-01-01T04:12:34.879Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -365,6 +365,13 @@
    "name": "つづら先輩は元カノだから",
    "episodes": [
     {
+     "guid": "tonarino_yj:episode:12207421984660882102",
+     "title": "[年賀イラスト] つづら先輩は元カノだから",
+     "url": "https://tonarinoyj.jp/episode/12207421984660882102",
+     "date": "2027-01-01T03:00:00.000Z",
+     "firstSeen": "2027-01-01T04:12:34.879Z"
+    },
+    {
      "guid": "tonarino_yj:episode:12207421984660882095",
      "title": "[第18話] つづら先輩は元カノだから",
      "url": "https://tonarinoyj.jp/episode/12207421984660882095",
@@ -391,19 +398,19 @@
      "url": "https://tonarinoyj.jp/episode/12207421984593263337",
      "date": "2026-12-04T03:00:00.000Z",
      "firstSeen": "2026-12-04T11:44:51.421Z"
-    },
-    {
-     "guid": "tonarino_yj:episode:12207421984570878713",
-     "title": "[おまけイラスト5] つづら先輩は元カノだから",
-     "url": "https://tonarinoyj.jp/episode/12207421984570878713",
-     "date": "2026-11-27T03:00:00.000Z",
-     "firstSeen": "2026-11-27T05:29:42.619Z"
     }
    ]
   },
   "https://tonarinoyj.jp/rss/series/12207421984080772880": {
    "name": "魔王さまの金曜日",
    "episodes": [
+    {
+     "guid": "tonarino_yj:episode:12207421984693449828",
+     "title": "[年賀イラスト] 魔王さまの金曜日",
+     "url": "https://tonarinoyj.jp/episode/12207421984693449828",
+     "date": "2027-01-01T03:00:00.000Z",
+     "firstSeen": "2027-01-01T04:12:34.879Z"
+    },
     {
      "guid": "tonarino_yj:episode:12207421984693449819",
      "title": "[第9話] 魔王さまの金曜日",
@@ -431,19 +438,19 @@
      "url": "https://tonarinoyj.jp/episode/12207421984439043089",
      "date": "2026-10-30T03:00:00.000Z",
      "firstSeen": "2026-10-30T03:05:15.298Z"
-    },
-    {
-     "guid": "tonarino_yj:episode:12207421984374506814",
-     "title": "[第5話] 魔王さまの金曜日",
-     "url": "https://tonarinoyj.jp/episode/12207421984374506814",
-     "date": "2026-10-16T03:00:00.000Z",
-     "firstSeen": null
     }
    ]
   },
   "https://tonarinoyj.jp/rss/series/14079602755518368515": {
    "name": "スライム聖女",
    "episodes": [
+    {
+     "guid": "tonarino_yj:episode:12207421984668821549",
+     "title": "[年賀イラスト] スライム聖女",
+     "url": "https://tonarinoyj.jp/episode/12207421984668821549",
+     "date": "2027-01-01T03:00:00.000Z",
+     "firstSeen": "2027-01-01T04:12:34.879Z"
+    },
     {
      "guid": "tonarino_yj:episode:12207421984664691512",
      "title": "[第71話] スライム聖女",
@@ -471,19 +478,19 @@
      "url": "https://tonarinoyj.jp/episode/12207421984480485127",
      "date": "2026-11-10T03:00:00.000Z",
      "firstSeen": "2026-11-10T04:51:24.270Z"
-    },
-    {
-     "guid": "tonarino_yj:episode:12207421984415780108",
-     "title": "[第67話] スライム聖女",
-     "url": "https://tonarinoyj.jp/episode/12207421984415780108",
-     "date": "2026-10-27T03:00:00.000Z",
-     "firstSeen": "2026-10-27T16:05:31.418Z"
     }
    ]
   },
   "https://tonarinoyj.jp/rss/series/2550912966036143710": {
    "name": "東京KINOKO〜世界ランキング1位のコミュ力最弱JK〜",
    "episodes": [
+    {
+     "guid": "tonarino_yj:episode:12207421984656688760",
+     "title": "[年賀イラスト] 東京KINOKO〜世界ランキング1位のコミュ力最弱JK〜",
+     "url": "https://tonarinoyj.jp/episode/12207421984656688760",
+     "date": "2027-01-01T03:00:00.000Z",
+     "firstSeen": "2027-01-01T04:12:34.879Z"
+    },
     {
      "guid": "tonarino_yj:episode:12207421984656688756",
      "title": "[第34話] 東京KINOKO〜世界ランキング1位のコミュ力最弱JK〜",
@@ -510,13 +517,6 @@
      "title": "[第31話] 東京KINOKO〜世界ランキング1位のコミュ力最弱JK〜",
      "url": "https://tonarinoyj.jp/episode/12207421984436708474",
      "date": "2026-10-30T03:00:00.000Z",
-     "firstSeen": null
-    },
-    {
-     "guid": "tonarino_yj:episode:12207421984373430093",
-     "title": "[第30話] 東京KINOKO〜世界ランキング1位のコミュ力最弱JK〜",
-     "url": "https://tonarinoyj.jp/episode/12207421984373430093",
-     "date": "2026-10-16T03:00:00.000Z",
      "firstSeen": null
     }
    ]
