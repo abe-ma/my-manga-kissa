@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T03:47:40.497Z",
+ "updatedAt": "2027-01-02T17:10:43.719Z",
  "series": {
   "https://shonenjumpplus.com/rss/series/17106567254826529090": {
    "name": "英雄機関",
@@ -325,18 +325,18 @@
    "name": "無敵のスバル",
    "episodes": [
     {
+     "guid": "jump_plus:episode:14369603304938010856",
+     "title": "[第34話]無敵のスバル",
+     "url": "https://shonenjumpplus.com/episode/14369603304938010856",
+     "date": "2027-01-02T15:00:00.000Z",
+     "firstSeen": "2027-01-02T17:10:43.719Z"
+    },
+    {
      "guid": "jump_plus:episode:9253191258425838795",
      "title": "[第33話]無敵のスバル",
      "url": "https://shonenjumpplus.com/episode/9253191258425838795",
      "date": "2026-12-26T15:00:00.000Z",
      "firstSeen": "2026-12-26T16:41:43.151Z"
-    },
-    {
-     "guid": "jump_plus:episode:9253191258425837592",
-     "title": "[第32話]無敵のスバル",
-     "url": "https://shonenjumpplus.com/episode/9253191258425837592",
-     "date": "2026-12-19T15:00:00.000Z",
-     "firstSeen": "2026-12-19T15:38:19.501Z"
     },
     {
      "guid": "jump_plus:episode:17107419589536396687",
@@ -1294,6 +1294,24 @@
  },
  "found": [
   {
+   "key": "https://shonenjumpplus.com/episode/14369603304938010791",
+   "kind": "new",
+   "site": "ジャンプ+",
+   "series": "テセウスのおじさん",
+   "title": "[第1話]テセウスのおじさん",
+   "url": "https://shonenjumpplus.com/episode/14369603304938010791",
+   "firstSeen": "2027-01-02T17:10:43.719Z"
+  },
+  {
+   "key": "https://www.sunday-webry.com/episode/12207421984703317289",
+   "kind": "oneshot",
+   "site": "サンデーうぇぶり",
+   "series": "三隣亡は穏やかに",
+   "title": "三隣亡は穏やかに",
+   "url": "https://www.sunday-webry.com/episode/12207421984703317289",
+   "firstSeen": "2027-01-02T17:10:43.719Z"
+  },
+  {
    "key": "https://shonenjumpplus.com/episode/14369603304938010224",
    "kind": "oneshot",
    "site": "ジャンプ+",
@@ -1544,24 +1562,6 @@
    "title": "二人の欲しいモノ",
    "url": "https://www.sunday-webry.com/episode/12207421984598777241",
    "firstSeen": "2026-12-08T00:06:01.111Z"
-  },
-  {
-   "key": "https://shonenjumpplus.com/episode/9253191258174208013",
-   "kind": "oneshot",
-   "site": "ジャンプ+",
-   "series": "因習村絶対に破壊するボーイの因習",
-   "title": "因習村絶対に破壊するボーイの因習",
-   "url": "https://shonenjumpplus.com/episode/9253191258174208013",
-   "firstSeen": "2026-12-06T18:56:25.113Z"
-  },
-  {
-   "key": "https://shonenjumpplus.com/episode/9253191258174207924",
-   "kind": "oneshot",
-   "site": "ジャンプ+",
-   "series": "餓車",
-   "title": "餓車",
-   "url": "https://shonenjumpplus.com/episode/9253191258174207924",
-   "firstSeen": "2026-12-05T18:59:11.221Z"
   }
  ]
 }
